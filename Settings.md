@@ -182,12 +182,37 @@ When an update is ready, a banner appears at the top of the main window. Click *
 
 ## Config
 
+### Language
+
+| Setting | Description |
+|---|---|
+| App language | UI display language |
+| API language (Pixiv locale) | Language for Pixiv API requests (en, ja, zh, ko, es, fr, de, it, pt, ru) |
+
+### Startup
+
 | Setting | Description |
 |---|---|
 | Start with Windows | Add to registry autostart |
 | Startup window state | Normal / Maximized / Minimized / System Tray |
 | Tray behavior | Disabled / Minimize to tray / Close to tray |
-| Start minimized to tray | Launch hidden |
+
+### Download Notifications
+
+Windows toast notifications for download jobs. Each toast shows the artist's profile photo as a banner image.
+
+| Setting | Default | Description |
+|---|---|---|
+| Download started | Off | Notify when a job begins |
+| Download completed | Off | Notify when a job finishes successfully |
+| Download failed | On | Notify when a job fails or completes with errors |
+
+Applies to individual, batch, and scheduled downloads.
+
+### Diagnostics & Logging
+
+| Setting | Description |
+|---|---|
 | Verbose logging | Extra log output to `pixora.log` |
 
 ### Log file locations

@@ -84,3 +84,36 @@ Configured in **Settings → Storage & Naming**:
 - **Retry count** — attempts before marking a file as failed
 - **Retry delay** — seconds between retry attempts
 - **Timeout** — seconds before a single download times out
+
+---
+
+## Avoiding Pixiv account bans
+
+Pixiv monitors for automated/bulk access and may temporarily restrict or permanently ban accounts that download too aggressively. Follow these guidelines to stay safe:
+
+### Recommended settings
+
+| Setting | Safe value | Notes |
+|---|---|---|
+| Max concurrent downloads | **1–3** | Never go above 5. Higher values spike request rates. |
+| Download delay | **1–3 sec** | Adds a pause between each file. 0 delay is a red flag. |
+| Retry delay | **5–10 sec** | Don't hammer a failing endpoint. |
+| Retry count | **2–3** | More retries = more requests on already-stressed endpoints. |
+
+### General advice
+
+- **Don't download an artist's entire catalog in one session.** Break large jobs into smaller page ranges spread over multiple sessions.
+- **Avoid downloading thousands of images per day.** Pixiv's internal thresholds aren't published, but staying under ~500–1000 files/day per account is generally safe.
+- **Use a real session cookie** (not a test/burner account). Pixiv is more likely to flag accounts with no browsing history that only make API calls.
+- **Keep "Max concurrent downloads" at 3 or lower.** Running 10+ parallel connections looks identical to a DDoS from Pixiv's perspective.
+- **Don't run scheduled downloads every few minutes.** Hourly or longer intervals are fine; sub-minute polling is not.
+- **If you see 429 (Too Many Requests) errors**, stop immediately, wait several hours, then lower your concurrency and delay settings before resuming.
+
+### If your account gets restricted
+
+Pixiv typically issues a temporary rate-limit (a few hours to 24 hours) rather than a permanent ban on first offence. If restricted:
+
+1. Stop all downloads immediately.
+2. Wait at least 24 hours.
+3. Reduce concurrency to 1 and add a 3+ second download delay.
+4. Resume with a smaller job (single artist, limited page range) to confirm access is restored.
