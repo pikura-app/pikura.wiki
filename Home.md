@@ -11,6 +11,7 @@
 | [[Rankings]] | Daily/weekly/monthly rankings with date picker |
 | [[Discover]] | Pixiv recommendations tailored to your account |
 | [[Bookmarks]] | Public, private, and local favorites |
+| [[Image-Editor]] | Non-destructive adjustments, color overlay, opacity, PNG export |
 | [[Downloads]] | Batch download by artist, ID, bookmarks, FANBOX |
 | [[Schedules]] | Automated recurring downloads |
 | [[FANBOX]] | Browse and download FANBOX creator content |

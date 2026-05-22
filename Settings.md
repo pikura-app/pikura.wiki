@@ -167,6 +167,19 @@ See [[Hoshi-AI-Assistant]] for full details.
 
 ---
 
+## Updates
+
+| Setting | Options | Description |
+|---|---|---|
+| Check for updates | Startup / Daily / Weekly / Never | How often Pixora checks for new releases |
+| Update channel | Stable / Pre-release | Stable gets only full releases; Pre-release includes betas |
+| Auto-download updates | On / Off | Silently downloads the installer in the background; you still confirm install |
+| Notify on update | On / Off | Shows a Windows toast notification when a new version is detected |
+
+When an update is ready, a banner appears at the top of the main window. Click **Install & Restart** to apply it. The installer runs silently in the background (UAC prompt appears once if Pixora is installed for all users).
+
+---
+
 ## Config
 
 | Setting | Description |
