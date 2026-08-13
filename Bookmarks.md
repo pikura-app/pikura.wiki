@@ -1,6 +1,6 @@
 # Bookmarks
 
-Five tabs manage different types of saved artworks.
+Four tabs manage different types of saved artworks.
 
 ![Bookmarks](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/bookmarks.png)
 
@@ -14,10 +14,6 @@ Artworks you've bookmarked publicly on Pixiv. Visible to other users on your pro
 ## Private Bookmarks
 
 Artworks bookmarked privately — only visible to you.
-
-## Liked
-
-Every artwork you've **liked** via Pikura's Like action on Pixiv, even if you haven't bookmarked it. This gives you a separate list of artworks you appreciated without cluttering your bookmark lists.
 
 ## Local Favorites
 
@@ -50,7 +46,7 @@ Pixiv Collections you've bookmarked. This tab shows the collections themselves (
 
 All bookmark actions operate on your real Pixiv account:
 
-- **Like** an artwork (heart icon) — adds it to your Liked tab and increments the public like count on Pixiv
+- **Like** an artwork (heart icon) — sends a like to Pixiv and increments the public like count (not a persistent save; use Bookmark to keep the artwork)
 - **Bookmark** publicly or privately — mirrors to your Pixiv bookmarks
 - **Follow / Unfollow** an artist — syncs with your Pixiv follows
 - Like, bookmark, and follow counts update immediately across Gallery, Discover, Rankings, Search, Pixivision, Bookmarks, and the inline viewer
@@ -59,7 +55,7 @@ All bookmark actions operate on your real Pixiv account:
 
 ## Downloading bookmarks
 
-1. Switch to the desired tab (Public / Private / Liked / Local Favorites)
+1. Switch to the desired tab (Public / Private / Local Favorites)
 2. Select artworks or use **Download All**
 3. Confirm the dialog
 4. Monitor progress in **Downloads → History**
