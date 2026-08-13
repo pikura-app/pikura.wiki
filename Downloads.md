@@ -1,6 +1,6 @@
 # Downloads
 
-Pixora's download system supports multiple input types, per-job settings overrides, and a persistent job queue.
+Pikura's download system supports multiple input types, per-job settings overrides, and a persistent job queue.
 
 ## Batch Download — By Artist
 
@@ -9,7 +9,7 @@ Pixora's download system supports multiple input types, per-job settings overrid
 3. Optionally override: download root, folder/filename templates, content filters
 4. Click **Download**
 
-Pixora fetches the full artwork ID list, then downloads in batches respecting your concurrency setting.
+Pikura fetches the full artwork ID list, then downloads in batches respecting your concurrency setting.
 
 ## Batch Download — By Image ID
 
@@ -22,6 +22,15 @@ Pixora fetches the full artwork ID list, then downloads in batches respecting yo
 1. Select Public or Private bookmarks
 2. Optionally set a tag filter or page range
 3. Click **Download**
+
+## Batch Download — By Collection
+
+1. Enter a Pixiv collection URL or collection ID
+2. Pikura fetches all artworks in the collection
+3. Optionally override download settings
+4. Click **Download**
+
+All artworks from the collection are saved into a single folder. You can also download collections directly from the [[Collections]] tab.
 
 ## Batch Download — FANBOX
 
@@ -47,24 +56,41 @@ Each batch download job can override global settings:
 
 Save your job configuration as a named preset and reuse it later — useful for regularly downloading specific artists with custom settings.
 
+### Per-artwork page selection
+
+The Download Preset dialog shows a page-selection text box for each selected artwork so you can choose which pages to download (e.g. `1,3,5-6`; default `all`).
+
+### Per-page preset apply
+
+Apply buttons in the page picker let you apply the current preset only to selected pages, or to the whole artwork.
+
 ## Job Queue & History
 
-All jobs are persisted in `%APPDATA%\Pixora\downloads.db` (SQLite).
+All jobs are persisted in `%APPDATA%\Pikura\downloads.db` (SQLite).
 
 | Column | Description |
 |---|---|
 | Name | Job name (e.g. artist name or "5 artworks") |
-| Type | Artist / ImageId / Bookmarks / FANBOX / etc. |
-| Status | Pending / Running / Completed / Failed |
+| Type | Artist / ImageId / Bookmarks / Collection / FANBOX / etc. |
+| Status | Queued / Pending / Running / Completed / Failed / Paused / Cancelled |
 | Progress | Per-target breakdown |
+| Queue badge | Numbered badge showing queue position |
 | Output folder | Click to open in Explorer |
 | Error | Shown inline if failed |
 
+### History grouping
+
+Completed, Failed, and Cancelled tabs group download jobs by date with collapsible headers ("Today", "Yesterday", weekday, or full date). Each header shows the job count and can be clicked to expand or collapse. The list is fully virtualized for performance with 1000+ history entries.
+
 ### Actions on jobs
 
-- **Cancel** — stops a running job
-- **Re-queue** — retries a failed job
-- **Open folder** — opens the output directory in Explorer
+| Action | Description |
+|---|---|
+| Cancel | Stops a running job |
+| Pause | Pauses a running job — progress is preserved |
+| Resume | Resumes a paused job from where it left off |
+| Re-queue | Retries a failed job, skipping already-downloaded artworks |
+| Open folder | Opens the output directory in Explorer |
 
 ## Content filtering
 
@@ -72,18 +98,31 @@ Global filters from **Settings → Content Filtering** apply to all downloads un
 
 - R-18 mode (off / on / only)
 - Filter AI-generated
-- Excluded tags (blacklist)
-- Blacklist by tag, title, or member ID
+- Excluded tags (blocklist)
+- Blocklist by tag, title, or member ID
+
+## Safe Mode (anti-suspension)
+
+Toggle in **Settings → Downloads → Download Behavior**, default OFF. When enabled:
+
+- Downloads run sequentially with 2–4s jittered gaps between artworks
+- 300–800ms between pages of multi-page works
+- 2–4s between targets in multi-target batch jobs
+- Honors `Retry-After` headers with exponential backoff on HTTP 429/503
+
+This prevents Pixiv from flagging your account for automated/bulk access.
 
 ## Concurrency & rate limiting
 
 Configured in **Settings → Storage & Naming**:
 
-- **Max concurrent downloads** — parallel download slots (default: 3)
-- **Download delay** — seconds to wait between individual file downloads
-- **Retry count** — attempts before marking a file as failed
-- **Retry delay** — seconds between retry attempts
-- **Timeout** — seconds before a single download times out
+| Setting | Description |
+|---|---|
+| Max concurrent downloads | Parallel download slots (default: 3) |
+| Download delay | Seconds to wait between individual file downloads |
+| Retry count | Auto-retry attempts on failure |
+| Retry delay | Seconds between retry attempts |
+| Timeout | Per-file download timeout |
 
 ---
 

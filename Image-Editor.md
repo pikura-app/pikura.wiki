@@ -14,14 +14,14 @@ All sliders update the preview in real time at up to 60 fps.
 
 | Adjustment | Range | Notes |
 |---|---|---|
-| Brightness | −100 – +100 | |
-| Contrast | −100 – +100 | |
-| Saturation | −100 – +100 | |
-| Hue | −180 – +180 | Rotates hue wheel |
-| Temperature | −100 – +100 | Cool (blue) ↔ Warm (orange) |
-| Tint | −100 – +100 | Green ↔ Magenta |
-| Highlights | −100 – +100 | |
-| Shadows | −100 – +100 | |
+| Brightness | -100 – +100 | |
+| Contrast | -100 – +100 | |
+| Saturation | -100 – +100 | |
+| Hue | -180 – +180 | Rotates hue wheel |
+| Temperature | -100 – +100 | Cool (blue) to Warm (orange) |
+| Tint | -100 – +100 | Green to Magenta |
+| Highlights | -100 – +100 | |
+| Shadows | -100 – +100 | |
 | **Opacity** | 0 – 100% | Makes the entire image transparent; alpha is preserved on PNG export |
 
 All color-matrix adjustments (brightness, contrast, saturation, hue, temperature, tint, highlights, shadows) are composed into a **single GPU filter pass** for minimal latency.
@@ -32,7 +32,7 @@ All color-matrix adjustments (brightness, contrast, saturation, hue, temperature
 
 | Adjustment | Range | Notes |
 |---|---|---|
-| Blur | 0 – 100 | Uses downscale → blur → upscale for large radii (~4× faster than naive blur) |
+| Blur | 0 – 100 | Uses downscale, blur, upscale for large radii (~4x faster than naive blur) |
 | Sharpness | 0 – 100 | Unsharp mask |
 
 ---

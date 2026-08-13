@@ -1,6 +1,6 @@
 # Hoshi AI Assistant
 
-Hoshi (ほし) is Pixora's built-in local AI assistant, powered by [Ollama](https://ollama.com). Everything runs on your machine — no data leaves your computer.
+Hoshi (ほし) is Pikura's built-in local AI assistant, powered by [Ollama](https://ollama.com). Everything runs on your machine — no data leaves your computer.
 
 ## Requirements
 
@@ -11,7 +11,7 @@ Hoshi (ほし) is Pixora's built-in local AI assistant, powered by [Ollama](http
 
 1. Go to **Settings → Hoshi AI**
 2. Toggle **Enable Hoshi**
-3. Pixora connects to your local Ollama instance
+3. Pikura connects to your local Ollama instance
 4. The status bar shows "Hoshi is ready" when connected
 
 ## Chatting with Hoshi
@@ -29,12 +29,16 @@ Hoshi (ほし) is Pixora's built-in local AI assistant, powered by [Ollama](http
 
 ### Asking about the image
 
-Click the **📎 image** button to attach the current page thumbnail to your next message. You can ask:
+Click the **image** button to attach the current page thumbnail to your next message. You can ask:
 
 - "What style is this drawn in?"
 - "What colors are dominant?"
 - "Describe what's happening in this artwork"
 - "What tools might have been used?"
+
+### Click-to-enlarge
+
+Click Hoshi's attached-image thumbnail to see it at full size — useful since the compact strip preview is too small to see details.
 
 ### Standalone sessions
 
@@ -50,19 +54,70 @@ Conversations are saved as named sessions and persist across restarts.
 | Grouped by date | Today / Yesterday / This Week / Earlier |
 | Rename | Right-click a session → Rename |
 | Delete | Right-click a session → Delete |
+| Duplicate | Right-click a session → Duplicate (preserves linked artwork) |
 | Switch | Click any session in the sidebar |
 | Image persistence | Vision image cached per session |
 
 ## Streaming
 
-Responses stream token-by-token as the model generates. Click **Stop** to cancel at any time.
+Responses stream token-by-token as the model generates, coalesced into smooth UI updates (~40ms batches). Click **Stop** to cancel at any time. A "Hoshi is thinking..." indicator shows in both the full tab and the compact inline-viewer panel.
 
 ## Actions from Hoshi
 
 While chatting about an artwork you can:
 
-- ❤️ **Favorite** — add to Local Favorites
-- ⬇️ **Download** — download the artwork directly
+| Action | Description |
+|---|---|
+| Favorite | Add to Local Favorites |
+| Download | Download the artwork directly |
+| View Artwork | Open the artwork in a new viewer tab |
+| Open URL | Open the artwork or artist page on pixiv.net in your browser |
+| Similar Art | Find visually similar artworks in your gallery |
+| Similar Artists | Find artists with similar styles |
+
+## Anime Image Tagger (ONNX)
+
+A local Danbooru-style tagger for accurate anime / Pixiv tag prediction. Runs entirely offline using ONNX models.
+
+### Supported tagger models
+
+| Model | Description |
+|---|---|
+| WD SwinV2 Tagger v3 | High-accuracy Danbooru tagger |
+| ML-Danbooru Caformer | Alternative Danbooru tagger |
+| PixAI Tagger v0.9 | Lightweight tagger |
+
+### Setting up the tagger
+
+1. Go to **Settings → Hoshi AI**
+2. Find the **Anime Image Tagger** section
+3. Click the install chip for your preferred tagger model — it downloads from Hugging Face
+4. Once installed, configure:
+   - **Threshold** — minimum confidence score for tag predictions
+   - **Max tags** — maximum number of tags to return
+   - **Auto-tag downloads** — automatically run the tagger on every downloaded image
+
+### Auto-tag downloaded images
+
+When enabled, every downloaded image gets a sidecar `<filename>.tags.txt` file with predicted tags organized by category:
+
+- Character tags
+- Copyright tags
+- Artist tags
+- General tags
+- Meta tags
+
+### Tag suggestions in chat
+
+The Hoshi AI panel's **Suggest tags** command uses the local ONNX tagger when enabled and installed, falling back to the vision model otherwise.
+
+## Multi-page submission support
+
+For multi-page artworks, a **Describe all pages** option appears in the Describe dropdown. This runs the vision model over every page of the submission instead of just the one you're viewing.
+
+## Full View shortcut
+
+Jump from the inline viewer's compact Hoshi panel straight to the full-size Hoshi tab, continuing the same chat session.
 
 ## Models
 
@@ -75,28 +130,39 @@ While chatting about an artwork you can:
 
 ### Custom models
 
-In **Settings → Hoshi AI**, enable **Use custom models** and enter any Ollama model name for text and/or vision.
+In **Settings → Hoshi AI**, enable **Use custom models** and select from the dropdown of installed models for text and/or vision.
+
+### Curated recommended models
+
+One-click install chips are provided for popular models. Hovering shows each model's category, description, and estimated size.
+
+| Model | Category | Best for |
+|---|---|---|
+| `llama3.2` | Text | Fast general chat |
+| `llama3.1` | Text | Higher quality chat |
+| `llava` | Vision | Vision + text |
+| `moondream` | Vision | Lightweight vision |
+| `qwen2.5` | Text | Multilingual |
+| `phi3` | Text | Small + fast |
+| `gemma2` | Text | General purpose |
+| `mistral` | Text | General purpose |
 
 ### Installing models
 
-1. Go to **Settings → Hoshi AI**
-2. Type a model name in the install box (e.g. `llama3.1`, `moondream`)
+1. Go to **Settings → Hoshi AI → Model Management**
+2. Click a recommended model chip or type a model name
 3. Click **Pull** — progress bar shows download percentage
 4. Click **Cancel** to abort a pull
 
-### Suggested models
-
-| Model | Best for |
-|---|---|
-| `llama3.2` | Fast general chat |
-| `llama3.1` | Higher quality chat |
-| `llava` | Vision + text |
-| `moondream` | Lightweight vision |
-| `qwen2.5` | Multilingual |
-| `phi3` | Small + fast |
-| `gemma2` | General purpose |
-| `mistral` | General purpose |
-
 ### Managing installed models
 
-The installed models list shows all models available in your local Ollama. You can delete models you no longer need from this list.
+The installed models list shows all Ollama and ONNX tagger models. For each model you can:
+
+- **Use for chat** — set as the active text model
+- **Use for vision** — set as the active vision model
+- **Use for tagging** — set as the active ONNX tagger
+- **Uninstall** — remove the model
+
+## Device-aware performance
+
+Pikura detects available CPU cores and memory at startup and scales image-fetch concurrency, decoded-image cache size, and background fetch parallelism accordingly, instead of assuming a high-end desktop.

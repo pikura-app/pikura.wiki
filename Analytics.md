@@ -12,7 +12,7 @@ Visualise your download history and usage patterns.
 
 ## Data source
 
-Analytics are computed from the local SQLite download database at `%APPDATA%\Pixora\downloads.db`. No data is sent anywhere.
+Analytics are computed from the local SQLite download database at `%APPDATA%\Pikura\downloads.db`. No data is sent anywhere.
 
 ## Notes
 

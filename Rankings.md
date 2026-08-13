@@ -37,11 +37,33 @@ View rankings for any past date — Pixiv keeps historical rankings going back y
 - Fixed / Natural card height
 - R-18 toggle
 
+## Advanced filtering
+
+Rankings support the same client-side filters available across the app:
+
+| Filter | Description |
+|---|---|
+| R-18 toggle | Show or hide R-18 content |
+| AI filter | Show or hide AI-generated content |
+| Tag blocklist | Hide artworks matching blocked tags |
+| Title blocklist | Hide artworks matching blocked titles |
+| Member ID blocklist | Hide artworks from blocked artists |
+
 ## Navigation
 
 - Side preview panel opens on card click
 - Inline artwork viewer with **prev / next** navigation through the ranking list
+- **First / Last** navigation with `<<` and `>>` buttons
+- **Jump to rank** — enter a rank number to navigate directly
 - Tag chips on cards — click any tag to open a tag search in Gallery
+
+## View in new tabs
+
+Select artworks from rankings and open them in their own inline viewer tabs for side-by-side browsing.
+
+## Pixiv-connected actions
+
+Like, bookmark, follow, and comment on ranked artworks directly — all actions sync to your Pixiv account. See [[Gallery]] for details.
 
 ## Downloading
 

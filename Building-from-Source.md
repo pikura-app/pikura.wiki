@@ -12,20 +12,20 @@
 ## Clone
 
 ```bash
-git clone https://github.com/pikura-app/pixora.git
-cd pixora
+git clone https://github.com/pikura-app/pikura.git
+cd pikura
 ```
 
 ## Build
 
 ```bash
-dotnet build src/Pixora.Avalonia/Pixora.Avalonia.csproj -c Debug
+dotnet build src/Pikura.Avalonia/Pikura.Avalonia.csproj -c Debug
 ```
 
 ## Run
 
 ```bash
-dotnet run --project src/Pixora.Avalonia/Pixora.Avalonia.csproj
+dotnet run --project src/Pikura.Avalonia/Pikura.Avalonia.csproj
 ```
 
 ## Publish (self-contained)
@@ -33,7 +33,7 @@ dotnet run --project src/Pixora.Avalonia/Pixora.Avalonia.csproj
 ### Windows x64
 
 ```bash
-dotnet publish src/Pixora.Avalonia/Pixora.Avalonia.csproj \
+dotnet publish src/Pikura.Avalonia/Pikura.Avalonia.csproj \
   -c Release -r win-x64 --self-contained true \
   -p:PublishSingleFile=true -o publish/win-x64
 ```
@@ -41,7 +41,7 @@ dotnet publish src/Pixora.Avalonia/Pixora.Avalonia.csproj \
 ### macOS x64
 
 ```bash
-dotnet publish src/Pixora.Avalonia/Pixora.Avalonia.csproj \
+dotnet publish src/Pikura.Avalonia/Pikura.Avalonia.csproj \
   -c Release -r osx-x64 --self-contained true \
   -p:PublishSingleFile=true -o publish/osx-x64
 ```
@@ -49,7 +49,7 @@ dotnet publish src/Pixora.Avalonia/Pixora.Avalonia.csproj \
 ### Linux x64
 
 ```bash
-dotnet publish src/Pixora.Avalonia/Pixora.Avalonia.csproj \
+dotnet publish src/Pikura.Avalonia/Pikura.Avalonia.csproj \
   -c Release -r linux-x64 --self-contained true \
   -p:PublishSingleFile=true -o publish/linux-x64
 ```
@@ -58,12 +58,12 @@ dotnet publish src/Pixora.Avalonia/Pixora.Avalonia.csproj \
 
 ```
 src/
-├── Pixora.Core/          # Business logic, services, models, settings
+├── Pikura.Core/          # Business logic, services, models, settings
 │   ├── Services/         # PixivClient, DownloadService, ScheduleExecutor, etc.
 │   ├── Settings/         # AppSettings, SettingsService, CredentialStore, AccountService
 │   ├── Models/           # ArtworkPreview, DownloadJob, etc.
 │   └── Data/             # SQLite repositories
-└── Pixora.Avalonia/      # UI layer (Avalonia)
+└── Pikura.Avalonia/      # UI layer (Avalonia)
     ├── Views/            # AXAML views
     ├── ViewModels/       # MVVM view models
     └── Services/         # UI services (navigation, dialogs, notifications)

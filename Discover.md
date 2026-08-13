@@ -10,6 +10,23 @@ Browse Pixiv's recommended artworks tailored to your account based on your brows
 - Inline artwork viewer with prev/next navigation
 - Side preview panel
 - Tag chips — click to search in Gallery
+- **View in new tabs** — open selected artworks in their own inline viewer tabs
+
+## Advanced filtering
+
+Discover supports the same client-side filters available across the app:
+
+| Filter | Description |
+|---|---|
+| R-18 toggle | Show or hide R-18 content |
+| AI filter | Show or hide AI-generated content |
+| Tag blocklist | Hide artworks matching blocked tags |
+| Title blocklist | Hide artworks matching blocked titles |
+| Member ID blocklist | Hide artworks from blocked artists |
+
+## Pixiv-connected actions
+
+Like, bookmark, follow, and comment on discovered artworks directly — all actions sync to your Pixiv account. See [[Gallery]] for details.
 
 ## Notes
 

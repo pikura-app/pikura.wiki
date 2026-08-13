@@ -1,21 +1,46 @@
 # Settings
 
-Settings are stored at `%APPDATA%\Pixora\settings.json` and saved automatically on every change.
+Settings are stored at `%APPDATA%\Pikura\settings.json` and saved automatically on every change.
 
 ---
 
 ## Appearance
 
+### Theme
+
 | Setting | Options |
 |---|---|
-| Theme | Dark / Light / System |
-| Font size scale | 0.5× – 2.0× |
+| Theme | Dark / Light / System / Scheduled |
+| Dark mode start | Time to switch to dark mode (default: 20:00) |
+| Dark mode end | Time to switch to light mode (default: 06:00) |
+
+**Scheduled** mode automatically switches between light and dark themes based on the times you configure.
+
+![Light and Dark mode](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/light-dark-mode-toggle.gif)
+
+### Accessibility
+
+| Setting | Options |
+|---|---|
+| Font size scale | 0.5x - 2.0x |
 | High contrast mode | On / Off |
 | Large fonts | On / Off |
 | Increased spacing | On / Off |
 | Reduce motion | On / Off |
 
-**Per-view defaults** (Gallery, Rankings, Discover, Bookmarks):
+### Background Overlay
+
+See [[Background Overlay]] for full details.
+
+| Setting | Description |
+|---|---|
+| Enable overlay | Turn the background overlay on or off |
+| Cycle mode | Sequential or Random, seconds or minutes |
+| Cycle interval | How often to switch images |
+| Default opacity | Starting opacity for new images |
+| Default brightness | Starting brightness for new images |
+
+**Per-view defaults** (Gallery, Rankings, Discover, Bookmarks, Search, Pixivision, Collections, Viewed History):
 - Grid / List view
 - Card size
 - Fixed / Natural card height
@@ -79,6 +104,13 @@ Controls the filename of each downloaded file.
 | `%searchTags%` | Searched tags |
 | `%tags%` | All artwork tags |
 
+### Download behavior
+
+| Setting | Description |
+|---|---|
+| Safe Mode | Anti-suspension mode — sequential downloads with jittered delays |
+| Download artist avatar and banner | Fetch `avatar.jpg` and `banner.jpg` to each artist's folder |
+
 ### Other storage settings
 
 | Setting | Description |
@@ -134,10 +166,28 @@ Controls the filename of each downloaded file.
 | Blur R-18 in gallery | On / Off |
 | Blur intensity | Slider |
 | Filter AI-generated | On / Off |
-| Excluded tags | List — artworks with these tags are hidden |
-| Blacklist tags | Exact or regex match |
-| Blacklist titles | Exact or regex match |
-| Blacklist member IDs | Block specific artists |
+
+### Blocklist
+
+Block artworks from appearing anywhere in the app by tag, title, or member ID. Blocklist scopes apply independently across all sections.
+
+| Blocklist type | Description |
+|---|---|
+| Blocklist tags | Exact or regex match — hide artworks with matching tags |
+| Blocklist titles | Exact or regex match — hide artworks with matching titles |
+| Blocklist member IDs | Block specific artists by user ID |
+| Blocklist scope | Configure where each blocklist applies (Gallery, Rankings, Discover, Bookmarks, Search, Pixivision, Viewed History, Downloads) |
+
+---
+
+## Viewed History
+
+| Setting | Description |
+|---|---|
+| Auto-clear retention | Automatically delete history older than a configurable window |
+| Retention period | How long to keep viewed history (e.g. 30 days, 90 days, 1 year, forever) |
+
+See [[Viewed History]] for full details.
 
 ---
 
@@ -160,10 +210,14 @@ See [[Hoshi-AI-Assistant]] for full details.
 | Setting | Description |
 |---|---|
 | Enable Hoshi | Connect to local Ollama |
-| Use custom models | Override default model names |
-| Text model | Model for chat (default: `llama3.2`) |
-| Vision model | Model for image analysis (default: `llava`) |
-| Installed models | Browse, pull, delete local models |
+| Active text model | Dropdown of installed models (default: `llama3.2`) |
+| Active vision model | Dropdown of installed models (default: `llava`) |
+| Active tagger model | Dropdown of installed ONNX taggers |
+| Tag threshold | Minimum confidence for tagger predictions |
+| Max tags | Maximum tags returned by the tagger |
+| Auto-tag downloads | Run tagger on every downloaded image |
+| Recommended models | One-click install chips for popular models |
+| Installed models | Browse, use, and uninstall models |
 
 ---
 
@@ -171,12 +225,12 @@ See [[Hoshi-AI-Assistant]] for full details.
 
 | Setting | Options | Description |
 |---|---|---|
-| Check for updates | Startup / Daily / Weekly / Never | How often Pixora checks for new releases |
+| Check for updates | Startup / Daily / Weekly / Never | How often Pikura checks for new releases |
 | Update channel | Stable / Pre-release | Stable gets only full releases; Pre-release includes betas |
 | Auto-download updates | On / Off | Silently downloads the installer in the background; you still confirm install |
 | Notify on update | On / Off | Shows a Windows toast notification when a new version is detected |
 
-When an update is ready, a banner appears at the top of the main window. Click **Install & Restart** to apply it. The installer runs silently in the background (UAC prompt appears once if Pixora is installed for all users).
+When an update is ready, a banner appears at the top of the main window. Click **Install & Restart** to apply it. The installer runs silently in the background (UAC prompt appears once if Pikura is installed for all users).
 
 ---
 
@@ -209,17 +263,25 @@ Windows toast notifications for download jobs. Each toast shows the artist's pro
 
 Applies to individual, batch, and scheduled downloads.
 
+### About
+
+| Setting | Description |
+|---|---|
+| GitHub Page | Link to the project's GitHub repository |
+| View Changelog | Opens the changelog for the current version |
+| Version | Current Pikura version |
+
 ### Diagnostics & Logging
 
 | Setting | Description |
 |---|---|
-| Verbose logging | Extra log output to `pixora.log` |
+| Verbose logging | Extra log output to `pikura.log` |
 
 ### Log file locations
 
 | File | Path |
 |---|---|
-| App log | `%APPDATA%\Pixora\pixora.log` |
-| Download log | `%APPDATA%\Pixora\download.log` |
-| Crash log | `%USERPROFILE%\Desktop\pixora-crash.txt` |
-| Settings | `%APPDATA%\Pixora\settings.json` |
+| App log | `%APPDATA%\Pikura\pikura.log` |
+| Download log | `%APPDATA%\Pikura\download.log` |
+| Crash log | `%USERPROFILE%\Desktop\pikura-crash.txt` |
+| Settings | `%APPDATA%\Pikura\settings.json` |
