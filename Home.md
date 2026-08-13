@@ -1,4 +1,4 @@
-# Pixora · ピクラ Wiki
+# Pikura · ピクラ Wiki
 
 > A modern desktop manager for Pixiv artwork — browse, download, schedule, and organise your collection.
 
