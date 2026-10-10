@@ -141,7 +141,9 @@ Controls the filename of each downloaded file.
 | FFmpeg codec | e.g. `libvpx-vp9` |
 | FFmpeg CRF | Quality setting (lower = better, larger file) |
 
-### Metadata export
+### Per-file metadata
+
+One sidecar per downloaded artwork, saved beside its images.
 
 | Setting | Description |
 |---|---|
@@ -154,6 +156,17 @@ Controls the filename of each downloaded file.
 | Verify image | Check integrity after download |
 | Preserve timestamp | Set file modified time to Pixiv's date |
 | Use local timezone | Convert timestamps to local time |
+
+### Metadata export (spreadsheet)
+
+Separate from the per-file sidecars above: **one table listing every artwork**, rather than one file per artwork. Found under **Image processing**.
+
+| Setting | Description |
+|---|---|
+| Also export artwork metadata with downloads | Each finished job writes `<job name>-metadata.<ext>` into its output folder. Off by default |
+| File format | CSV, TSV, JSON, or plain text |
+
+Metadata can also be exported **without downloading anything** — right-click an artwork, or a past job in History. See [[Metadata-Export]] for the full field list.
 
 ---
 
@@ -240,8 +253,10 @@ When an update is ready, a banner appears at the top of the main window. Click *
 
 | Setting | Description |
 |---|---|
-| App language | UI display language |
+| App language | UI display language — English, 日本語, 中文, 한국어. Applies **immediately**, no restart needed |
 | API language (Pixiv locale) | Language for Pixiv API requests (en, ja, zh, ko, es, fr, de, it, pt, ru) |
+
+> **Translation coverage is partial.** The translation framework is in place and switching language takes effect instantly, but only part of the interface is translated so far — the rest stays in English and will be filled in over successive releases. The Japanese, Chinese and Korean strings are machine-assisted and awaiting native-speaker review; corrections are very welcome via [an issue](https://github.com/pikura-app/pikura/issues/new).
 
 ### Startup
 

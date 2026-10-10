@@ -17,8 +17,10 @@
 | [[Pixivision]] | Browse Pixivision articles, spotlights, and interviews |
 | [[Search]] | Global search across artworks, artists, novels, and users |
 | [[Viewed History]] | Local browsing history with calendar navigation |
-| [[Collage]] | Combine selected artworks into a single collage tab |
-| [[Background Overlay]] | Use artwork as a full-window animated background |
+| [[Collage]] | Combine selected artworks into collage tabs, and add to any collage you choose |
+| [[Fullscreen-Viewer]] | Distraction-free viewing, jump strips, and choosing what to navigate |
+| [[Metadata-Export]] | Save artwork details to CSV, TSV, JSON, or text — with or without downloading |
+| [[Background Overlay]] | Use artwork as a full-window background, by ID, link, path, or list file |
 | [[Image-Editor]] | Non-destructive adjustments, color overlay, opacity, PNG export |
 | [[Downloads]] | Batch download by artist, ID, bookmarks, collections, FANBOX |
 | [[Schedules]] | Automated recurring downloads |

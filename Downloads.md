@@ -36,6 +36,12 @@ All artworks from the collection are saved into a single folder. You can also do
 
 See [[FANBOX]] for full details.
 
+## Exporting metadata with downloads
+
+Turn on **Settings → Image processing → Also export artwork metadata with downloads** and each finished job writes a `<job name>-metadata.csv` (or TSV/JSON/TXT) into its own output folder, listing the id, artist, link, size, upload date, views, bookmarks, and tags of every artwork it saved.
+
+You can also export metadata for a past job by right-clicking it in **History**, or export without downloading anything at all from an artwork's right-click menu. See [[Metadata-Export]].
+
 ## Per-job settings overrides
 
 Each batch download job can override global settings:

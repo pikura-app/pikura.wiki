@@ -96,6 +96,25 @@ Select artworks and open them in their own inline viewer tabs from Gallery, Disc
 
 All viewer tabs (including collage tabs) **persist across app restarts** — your open tabs are saved and restored when you reopen Pikura.
 
+### Fullscreen
+
+**Right-click → ⛶ Open full screen**, or use the inline viewer's fullscreen button, for a distraction-free view with page and artwork jump strips, and a **Show** dropdown for choosing which set of artworks you're navigating. See [[Fullscreen-Viewer]].
+
+## Artwork right-click menu
+
+| Item | What it does |
+|---|---|
+| ☑ Select / ☒ Deselect | Toggle the card's selection |
+| ↓ Download all / first page only | Download without opening the artwork |
+| 👁 Open in side panel · ⛶ Open full screen · ⊞ Open in new tab · ⧉ Open in popup | Ways to view it |
+| 🌐 Open on pixiv.net · 👤 Open artist gallery | Jump out to the source or the artist |
+| 💙 Follow / 💔 Unfollow artist | |
+| ★ Add to / remove from local favorites | |
+| Copy artwork ID · Copy artist ID · 📋 Copy image | |
+| 🖼 Use as app background | Adds it to the [[Background-Overlay]] rotation |
+| 💾 Export metadata… | Saves this artwork's details to CSV/TSV/JSON/TXT |
+| 💾 Export metadata of selected… | Same for every selected artwork — see [[Metadata-Export]] |
+
 ## Pixiv-connected actions
 
 All actions operate on your real Pixiv account:
@@ -115,8 +134,10 @@ Actions sync immediately across all sections of the app.
 ## Creating a collage
 
 1. Select multiple artworks using checkbox multi-select
-2. Click **Open as Collage**
+2. Click **View as Collage**
 3. A new collage tab opens with all selected artworks combined
+
+To add to a collage you already have open, use **Add to Collage** instead. Its **▾** arrow → **Choose collage…** lets you pick exactly which collage (or several at once) should receive the artworks.
 
 See [[Collage]] for full details.
 

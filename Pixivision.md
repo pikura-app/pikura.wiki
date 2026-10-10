@@ -52,8 +52,16 @@ Click any article card to open the article detail view within Pikura:
 
 The Pixivision sidebar displays:
 
-- **Monthly Ranking** banner — links to the current month's top illustrations
-- **Featured** banner — highlights the current editorial pick
+- **Monthly Ranking** — the current month's top illustrations
+- **Featured** — the current editorial picks
+
+Toggle it with the **Featured** button in the toolbar.
+
+### Resizing the sidebar
+
+The slider next to the **Featured** toggle sets the sidebar's width (200–520 px). Thumbnails and title text scale with it, so widening the panel genuinely makes the artwork bigger rather than just stretching the text column — handy when the default size truncates every title.
+
+The width is remembered between sessions.
 
 ## Inline viewer integration
 
