@@ -162,3 +162,15 @@ Pixiv typically issues a temporary rate-limit (a few hours to 24 hours) rather t
 2. Wait at least 24 hours.
 3. Reduce concurrency to 1 and add a 3+ second download delay.
 4. Resume with a smaller job (single artist, limited page range) to confirm access is restored.
+
+## Resumable downloads
+
+Interrupted downloads resume where they left off (HTTP Range). Partial files are kept for transient failures and cleaned up automatically when a file's integrity can't be salvaged.
+
+## Rate-limit backoff
+
+pixiv rate limits are always waited out — including outside Safe Mode. The job shows a visible countdown and a **Retry now** button if you don't want to wait.
+
+## Network errors
+
+Blocked or intercepting networks show a clear explanation instead of a raw SSL error; on in-flight and public Wi-Fi Pikura falls back to HTTP/3, and pixiv requests are retried after connection errors.

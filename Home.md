@@ -12,7 +12,7 @@
 | [[Gallery]] | Browse followed artists, search, filter, sort, inline viewer |
 | [[Rankings]] | Daily/weekly/monthly rankings with date picker |
 | [[Discover]] | Pixiv recommendations tailored to your account |
-| [[Bookmarks]] | Public, private, liked, local favorites, and bookmarked collections |
+| [[Bookmarks]] | Public, private, and local favorites, and bookmarked collections |
 | [[Collections]] | Browse and download Pixiv's curated collections |
 | [[Pixivision]] | Browse Pixivision articles, spotlights, and interviews |
 | [[Search]] | Global search across artworks, artists, novels, and users |
@@ -25,11 +25,15 @@
 | [[Downloads]] | Batch download by artist, ID, bookmarks, collections, FANBOX |
 | [[Schedules]] | Automated recurring downloads |
 | [[FANBOX]] | Browse and download FANBOX creator content |
-| [[Hoshi-AI-Assistant]] | Local AI assistant powered by Ollama with ONNX tagging |
+| [[Hoshi-AI-Assistant]] | Local AI assistant — chats with memory, per-artwork context, and actions on pixiv |
+| [[Library]] | Local index of downloaded art — search, AI tags, duplicates, folders |
+| [[Touch-&-Pen]] | Touch gestures, pinch zoom, and touch mode |
 | [[Analytics]] | Download history charts and statistics |
 | [[Settings]] | All settings documented |
 | [[Security]] | Credential encryption, no telemetry, auto-update |
 | [[Building-from-Source]] | How to build and run locally |
+
+**New in 2.5:** local Library, background AI tagging, rebuilt Hoshi with chat history, GPU acceleration, touch & pen, and resumable downloads — see the [release notes](https://github.com/pikura-app/pikura/releases/latest).
 
 ## Quick links
 

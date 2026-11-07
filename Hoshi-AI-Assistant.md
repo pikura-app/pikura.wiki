@@ -166,3 +166,38 @@ The installed models list shows all Ollama and ONNX tagger models. For each mode
 ## Device-aware performance
 
 Pikura detects available CPU cores and memory at startup and scales image-fetch concurrency, decoded-image cache size, and background fetch parallelism accordingly, instead of assuming a high-end desktop.
+
+## Chat history (2.5)
+
+Chats live in a fast local database — the list is instant at startup.
+
+- **Search** — filters the list as you type (archived chats are included and get an "Archived" badge).
+- **Pin** — keeps a chat at the top of the list.
+- **Folders** — **⋯ → New folder…** creates one; rename or delete (delete returns the chats to unfiled) from the folder header's menu. A chat's own menu has a **Move to folder** submenu.
+- **Archive** — hides a chat from the normal list without deleting it. Archived chats are exempt from automatic cleanup; sending a message in one unarchives it.
+- **All / Pinned / Archived** filter and **group by Date / Type** dropdowns sit under the search box.
+- **Auto-cleanup** — old unpinned, unarchived chats are removed automatically.
+- **Storage panel** — shows how much space Hoshi's database and images use.
+- Chats from earlier versions migrate automatically on first launch.
+
+## Per-artwork chats (2.5)
+
+Opening an artwork doesn't create a chat. When you use Hoshi on that artwork — ask a question, Describe, Similar — a chat for that artwork is created on the spot. Each chat keeps its own image, including downloaded and local files, so navigating the viewer doesn't change what Hoshi is looking at.
+
+## What Hoshi can do (2.5)
+
+Given a capable tool-calling model, Hoshi can act for you: search pixiv, find similar art and similar artists, open an artwork or an artist's gallery, download an artwork, favourite it, and suggest tags.
+
+## Stop button (2.5)
+
+A **Stop** button appears while an answer streams. Stopping keeps whatever was written so far.
+
+## Model recommendations & GPU (2.5)
+
+- Settings recommends fast non-thinking `-instruct` vision models (qwen3-vl 2b / 4b / 8b) and warns when a slower "thinking" model is selected.
+- **Let Hoshi use the integrated GPU** — experimental opt-in for Ollama on Intel Arc and similar iGPUs; toggling restarts Ollama (a confirmation is shown first). The status line shows whether Ollama is actually using GPU or CPU.
+- Pikura never launches the Ollama installer without asking.
+
+## AI acceleration (2.5)
+
+The anime tagger can run on your GPU via DirectML — **Settings → AI acceleration** (Auto / GPU (DirectML) / CPU only), roughly 3× faster than CPU in testing. Auto uses the GPU when available and falls back to the CPU.

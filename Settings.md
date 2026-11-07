@@ -229,8 +229,16 @@ See [[Hoshi-AI-Assistant]] for full details.
 | Tag threshold | Minimum confidence for tagger predictions |
 | Max tags | Maximum tags returned by the tagger |
 | Auto-tag downloads | Run tagger on every downloaded image |
-| Recommended models | One-click install chips for popular models |
+| Recommended models | One-click install chips — now recommends fast non-thinking `-instruct` vision models; a warning appears when a slower "thinking" model is selected |
+| Let Hoshi use the integrated GPU | Experimental: makes Ollama use an iGPU (e.g. Intel Arc) instead of CPU. Restarts Ollama with a confirmation. Status line shows GPU/CPU |
+| Hoshi chat retention & storage | Automatic cleanup of old unpinned/unarchived chats; storage panel shows database and image usage |
 | Installed models | Browse, use, and uninstall models |
+
+## AI acceleration
+
+| Setting | Options | Description |
+|---|---|---|
+| AI acceleration | Auto / GPU (DirectML) / CPU only | Hardware for Pikura's own AI models (the anime tagger). Auto uses the GPU when available and falls back to the CPU. Status text shows the provider in use |
 
 ---
 
@@ -256,7 +264,7 @@ When an update is ready, a banner appears at the top of the main window. Click *
 | App language | UI display language — English, 日本語, 中文, 한국어. Applies **immediately**, no restart needed |
 | API language (Pixiv locale) | Language for Pixiv API requests (en, ja, zh, ko, es, fr, de, it, pt, ru) |
 
-> **Translation coverage is partial.** The translation framework is in place and switching language takes effect instantly, but only part of the interface is translated so far — the rest stays in English and will be filled in over successive releases. The Japanese, Chinese and Korean strings are machine-assisted and awaiting native-speaker review; corrections are very welcome via [an issue](https://github.com/pikura-app/pikura/issues/new).
+> The Japanese, Chinese and Korean strings are machine-assisted and awaiting native-speaker review; corrections are very welcome via [an issue](https://github.com/pikura-app/pikura/issues/new).
 
 ### Startup
 
@@ -265,6 +273,8 @@ When an update is ready, a banner appears at the top of the main window. Click *
 | Start with Windows | Add to registry autostart |
 | Startup window state | Normal / Maximized / Minimized / System Tray |
 | Tray behavior | Disabled / Minimize to tray / Close to tray |
+| Reopen viewer tabs from last session on startup | When off, the viewer starts empty; your tabs are still saved, so turning it back on restores them |
+| Touch mode | Off / Auto / On — enlarges buttons and fields when a touchscreen or pen is used |
 
 ### Download Notifications
 
