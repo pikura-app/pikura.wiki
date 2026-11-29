@@ -6,10 +6,10 @@ Pikura never stores your Pixiv credentials in plaintext. Both `PHPSESSID` and `R
 
 | Platform | Encryption method |
 |---|---|
-| Windows | **DPAPI** (`CurrentUser` scope) — only your Windows user account on your machine can decrypt |
+| Windows | **DPAPI** (`CurrentUser` scope). Only your Windows user account on your machine can decrypt |
 | macOS / Linux | **AES-256-GCM** with a key derived from your machine name + username, stored in `%APPDATA%/Pikura/.keyfile` |
 
-Encrypted values are prefixed with `ENC:` in storage. If a legacy plaintext value is found on load, it is re-encrypted and saved automatically — no manual migration needed.
+Encrypted values are prefixed with `ENC:` in storage. If a legacy plaintext value is found on load, it is re-encrypted and saved automatically. No manual migration needed.
 
 ## Account profiles
 
@@ -36,7 +36,7 @@ The Windows uninstaller offers two options:
 | Option | Description |
 |---|---|
 | **Standard uninstall** | Removes the application but keeps your settings, saved Pixiv login, download history/database, cached images, and downloaded AI tagging models in place for a future reinstall |
-| **Full removal** | Removes everything — application, settings, saved Pixiv login, download history/database, cached images, and downloaded AI tagging models |
+| **Full removal** | Removes everything. Application, settings, saved Pixiv login, download history/database, cached images, and downloaded AI tagging models |
 
 ## Source code
 

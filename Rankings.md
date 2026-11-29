@@ -1,6 +1,6 @@
 # Rankings
 
-Browse Pixiv's ranking charts — daily, weekly, monthly, and more.
+Browse Pixiv's ranking charts. Daily, weekly, monthly, and more.
 
 ## Ranking modes
 
@@ -28,7 +28,7 @@ Filter by: **All**, **Illust**, **Ugoira**, **Manga**
 
 ## Date picker
 
-View rankings for any past date — Pixiv keeps historical rankings going back years.
+View rankings for any past date. Pixiv keeps historical rankings going back years.
 
 ## Display options
 
@@ -54,8 +54,12 @@ Rankings support the same client-side filters available across the app:
 - Side preview panel opens on card click
 - Inline artwork viewer with **prev / next** navigation through the ranking list
 - **First / Last** navigation with `<<` and `>>` buttons
-- **Jump to rank** — enter a rank number to navigate directly
-- Tag chips on cards — click any tag to open a tag search in Gallery
+- **Jump to rank**: enter a rank number to navigate directly
+- Tag chips on cards: click any tag to open a tag search in Gallery
+
+## Novels
+
+Switch the content type to **Novels** to see the novel rankings, in SFW or R-18 mode. Novels open in the [[Novels]] reader. To download several, tick them and use **Download novels ▾**.
 
 ## View in new tabs
 
@@ -63,7 +67,7 @@ Select artworks from rankings and open them in their own inline viewer tabs for 
 
 ## Pixiv-connected actions
 
-Like, bookmark, follow, and comment on ranked artworks directly — all actions sync to your Pixiv account. See [[Gallery]] for details.
+Like, bookmark, follow, and comment on ranked artworks directly. All actions sync to your Pixiv account. See [[Gallery]] for details.
 
 ## Downloading
 

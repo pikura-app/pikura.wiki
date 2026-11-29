@@ -2,7 +2,7 @@
 
 Pikura's download system supports multiple input types, per-job settings overrides, and a persistent job queue.
 
-## Batch Download — By Artist
+## Batch Download: By Artist
 
 1. Enter a Pixiv user ID or profile URL
 2. Set a **page range** (e.g. `1-10`, `all`, `1,3,5`)
@@ -11,19 +11,19 @@ Pikura's download system supports multiple input types, per-job settings overrid
 
 Pikura fetches the full artwork ID list, then downloads in batches respecting your concurrency setting.
 
-## Batch Download — By Image ID
+## Batch Download: By Image ID
 
 1. Enter one or more Pixiv illust IDs (comma-separated or one per line)
 2. Same per-job overrides available
 3. Click **Download**
 
-## Batch Download — Bookmarks
+## Batch Download: Bookmarks
 
 1. Select Public or Private bookmarks
 2. Optionally set a tag filter or page range
 3. Click **Download**
 
-## Batch Download — By Collection
+## Batch Download: By Collection
 
 1. Enter a Pixiv collection URL or collection ID
 2. Pikura fetches all artworks in the collection
@@ -32,7 +32,7 @@ Pikura fetches the full artwork ID list, then downloads in batches respecting yo
 
 All artworks from the collection are saved into a single folder. You can also download collections directly from the [[Collections]] tab.
 
-## Batch Download — FANBOX
+## Batch Download: FANBOX
 
 See [[FANBOX]] for full details.
 
@@ -60,7 +60,7 @@ Each batch download job can override global settings:
 
 ## Download Presets
 
-Save your job configuration as a named preset and reuse it later — useful for regularly downloading specific artists with custom settings.
+Save your job configuration as a named preset and reuse it later. Useful for regularly downloading specific artists with custom settings.
 
 ### Per-artwork page selection
 
@@ -93,7 +93,7 @@ Completed, Failed, and Cancelled tabs group download jobs by date with collapsib
 | Action | Description |
 |---|---|
 | Cancel | Stops a running job |
-| Pause | Pauses a running job — progress is preserved |
+| Pause | Pauses a running job. Progress is preserved |
 | Resume | Resumes a paused job from where it left off |
 | Re-queue | Retries a failed job, skipping already-downloaded artworks |
 | Open folder | Opens the output directory in Explorer |
@@ -169,7 +169,7 @@ Interrupted downloads resume where they left off (HTTP Range). Partial files are
 
 ## Rate-limit backoff
 
-pixiv rate limits are always waited out — including outside Safe Mode. The job shows a visible countdown and a **Retry now** button if you don't want to wait.
+pixiv rate limits are always waited out. Including outside Safe Mode. The job shows a visible countdown and a **Retry now** button if you don't want to wait.
 
 ## Network errors
 

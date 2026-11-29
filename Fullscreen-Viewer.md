@@ -29,7 +29,7 @@ The **Show** dropdown above the strip controls which set of artworks you're navi
 | **⊞ _collage name_** | One entry per open collage, listed by name. `●` marks the tab you're on |
 | **_Section_: _tab name_** | One entry per open viewer tab, labelled by where it came from — `Rankings:`, `Bookmarks:`, `Discover:`, `Pixivision:`, `Search:`, `Collection:` |
 | **Bookmarks: Public / Private / Local favorites**, **Discover**, **Pixivision**, **Search**, **Collection** | Whatever each section is currently showing, even if you never opened a tab from it |
-| **_Artist_ — all in gallery** | Everything loaded for that artist, grouped per artist. Collage-only artworks are excluded so they aren't counted twice |
+| **_Artist_. All in gallery** | Everything loaded for that artist, grouped per artist. Collage-only artworks are excluded so they aren't counted twice |
 | **Everything (incl. collages)** | The full union of all of the above |
 
 Arrow-key navigation follows the same selection, so the strip and the keyboard never disagree.
@@ -40,8 +40,8 @@ Your choice is remembered when you reopen the strip, and the list is rebuilt eac
 
 Sections that can fetch more show two buttons next to the dropdown:
 
-- **Load more** — fetches the next page
-- **Load all _N_** — keeps fetching until the source is exhausted
+- **Load more**: fetches the next page
+- **Load all _N_**: keeps fetching until the source is exhausted
 
 Counts make the state obvious: `(50 of 112)` when the total is known, `(50+)` when there's more but Pixiv hasn't said how much, and a plain `(112)` once everything is loaded. The strip refreshes after each page so you can watch it fill.
 
@@ -56,13 +56,13 @@ Opening a collage fullscreen gives it the same treatment, with **☰ Tiles** ins
 - **Right-click → Open all tiles in separate tabs** to fan the whole collage out
 - The same **Show** dropdown is available, starting at **⊞ This collage**
 
-The window opens immediately using thumbnails you already have, then sharpens tiles in the background — a 100-item collage no longer waits for every tile to be upgraded before appearing.
+The window opens immediately using thumbnails you already have, then sharpens tiles in the background. A 100-item collage no longer waits for every tile to be upgraded before appearing.
 
 ## Image quality
 
 The viewer paints the image it already has straight away, then upgrades:
 
-1. The thumbnail or cached bitmap you were already looking at — instant
+1. The thumbnail or cached bitmap you were already looking at. Instant
 2. The **Regular** size
 3. The full-resolution **Original**
 

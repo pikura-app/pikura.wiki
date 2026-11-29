@@ -1,6 +1,6 @@
 # Pixivision
 
-Browse [pixivision.net](https://www.pixivision.net)'s editorial article feed directly within Pikura — artist interviews, featured spotlights, illustration tutorials, and themed showcases.
+Browse [pixivision.net](https://www.pixivision.net)'s editorial article feed directly within Pikura. Artist interviews, featured spotlights, illustration tutorials, and themed showcases.
 
 ![Pixivision](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/pixivision.png)
 
@@ -39,7 +39,7 @@ Use the built-in **calendar** to jump directly to articles from any specific dat
 Click any article card to open the article detail view within Pikura:
 
 - Full article text and images are rendered inline
-- **Embedded Pixiv artworks** are displayed as interactive cards — click to open them in the inline viewer
+- **Embedded Pixiv artworks** are displayed as interactive cards. Click to open them in the inline viewer
 - Navigate back to the article list or use the calendar to jump to other dates
 
 ## Saved articles
@@ -52,14 +52,14 @@ Click any article card to open the article detail view within Pikura:
 
 The Pixivision sidebar displays:
 
-- **Monthly Ranking** — the current month's top illustrations
-- **Featured** — the current editorial picks
+- **Monthly Ranking**: the current month's top illustrations
+- **Featured**: the current editorial picks
 
 Toggle it with the **Featured** button in the toolbar.
 
 ### Resizing the sidebar
 
-The slider next to the **Featured** toggle sets the sidebar's width (200–520 px). Thumbnails and title text scale with it, so widening the panel genuinely makes the artwork bigger rather than just stretching the text column — handy when the default size truncates every title.
+The slider next to the **Featured** toggle sets the sidebar's width (200–520 px). Thumbnails and title text scale with it, so widening the panel genuinely makes the artwork bigger rather than just stretching the text column. Handy when the default size truncates every title.
 
 The width is remembered between sessions.
 
@@ -86,6 +86,6 @@ Filter Pixivision content with the same tools available across the app:
 
 ## Notes
 
-- Pixivision does not have a supported public API — Pikura scrapes the public site
+- Pixivision does not have a supported public API. Pikura scrapes the public site
 - You must be signed in for full article and artwork access
 - Content updates whenever you refresh or navigate to a new page

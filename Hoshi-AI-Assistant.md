@@ -1,6 +1,6 @@
 # Hoshi AI Assistant
 
-Hoshi (ほし) is Pikura's built-in local AI assistant, powered by [Ollama](https://ollama.com). Everything runs on your machine — no data leaves your computer.
+Hoshi (ほし) is Pikura's built-in local AI assistant, powered by [Ollama](https://ollama.com). Everything runs on your machine. No data leaves your computer.
 
 ## Requirements
 
@@ -38,7 +38,7 @@ Click the **image** button to attach the current page thumbnail to your next mes
 
 ### Click-to-enlarge
 
-Click Hoshi's attached-image thumbnail to see it at full size — useful since the compact strip preview is too small to see details.
+Click Hoshi's attached-image thumbnail to see it at full size. Useful since the compact strip preview is too small to see details.
 
 ### Standalone sessions
 
@@ -91,11 +91,11 @@ A local Danbooru-style tagger for accurate anime / Pixiv tag prediction. Runs en
 
 1. Go to **Settings → Hoshi AI**
 2. Find the **Anime Image Tagger** section
-3. Click the install chip for your preferred tagger model — it downloads from Hugging Face
+3. Click the install chip for your preferred tagger model. It downloads from Hugging Face
 4. Once installed, configure:
-   - **Threshold** — minimum confidence score for tag predictions
-   - **Max tags** — maximum number of tags to return
-   - **Auto-tag downloads** — automatically run the tagger on every downloaded image
+   - **Threshold**: minimum confidence score for tag predictions
+   - **Max tags**: maximum number of tags to return
+   - **Auto-tag downloads**: automatically run the tagger on every downloaded image
 
 ### Auto-tag downloaded images
 
@@ -151,17 +151,17 @@ One-click install chips are provided for popular models. Hovering shows each mod
 
 1. Go to **Settings → Hoshi AI → Model Management**
 2. Click a recommended model chip or type a model name
-3. Click **Pull** — progress bar shows download percentage
+3. Click **Pull**: progress bar shows download percentage
 4. Click **Cancel** to abort a pull
 
 ### Managing installed models
 
 The installed models list shows all Ollama and ONNX tagger models. For each model you can:
 
-- **Use for chat** — set as the active text model
-- **Use for vision** — set as the active vision model
-- **Use for tagging** — set as the active ONNX tagger
-- **Uninstall** — remove the model
+- **Use for chat**: set as the active text model
+- **Use for vision**: set as the active vision model
+- **Use for tagging**: set as the active ONNX tagger
+- **Uninstall**: remove the model
 
 ## Device-aware performance
 
@@ -169,20 +169,20 @@ Pikura detects available CPU cores and memory at startup and scales image-fetch 
 
 ## Chat history (2.5)
 
-Chats live in a fast local database — the list is instant at startup.
+Chats live in a fast local database. The list is instant at startup.
 
-- **Search** — filters the list as you type (archived chats are included and get an "Archived" badge).
-- **Pin** — keeps a chat at the top of the list.
-- **Folders** — **⋯ → New folder…** creates one; rename or delete (delete returns the chats to unfiled) from the folder header's menu. A chat's own menu has a **Move to folder** submenu.
-- **Archive** — hides a chat from the normal list without deleting it. Archived chats are exempt from automatic cleanup; sending a message in one unarchives it.
+- **Search**: filters the list as you type (archived chats are included and get an "Archived" badge).
+- **Pin**: keeps a chat at the top of the list.
+- **Folders**: **⋯ → New folder…** creates one; rename or delete (delete returns the chats to unfiled) from the folder header's menu. A chat's own menu has a **Move to folder** submenu.
+- **Archive**: hides a chat from the normal list without deleting it. Archived chats are exempt from automatic cleanup; sending a message in one unarchives it.
 - **All / Pinned / Archived** filter and **group by Date / Type** dropdowns sit under the search box.
-- **Auto-cleanup** — old unpinned, unarchived chats are removed automatically.
-- **Storage panel** — shows how much space Hoshi's database and images use.
+- **Auto-cleanup**: old unpinned, unarchived chats are removed automatically.
+- **Storage panel**: shows how much space Hoshi's database and images use.
 - Chats from earlier versions migrate automatically on first launch.
 
 ## Per-artwork chats (2.5)
 
-Opening an artwork doesn't create a chat. When you use Hoshi on that artwork — ask a question, Describe, Similar — a chat for that artwork is created on the spot. Each chat keeps its own image, including downloaded and local files, so navigating the viewer doesn't change what Hoshi is looking at.
+Opening an artwork doesn't create a chat. When you use Hoshi on that artwork. Ask a question, Describe, Similar. A chat for that artwork is created on the spot. Each chat keeps its own image, including downloaded and local files, so navigating the viewer doesn't change what Hoshi is looking at.
 
 ## What Hoshi can do (2.5)
 
@@ -195,7 +195,7 @@ A **Stop** button appears while an answer streams. Stopping keeps whatever was w
 ## Model recommendations & GPU (2.5)
 
 - Settings recommends fast non-thinking `-instruct` vision models (qwen3-vl 2b / 4b / 8b) and warns when a slower "thinking" model is selected.
-- **Let Hoshi use the integrated GPU** — experimental opt-in for Ollama on Intel Arc and similar iGPUs; toggling restarts Ollama (a confirmation is shown first). The status line shows whether Ollama is actually using GPU or CPU.
+- **Let Hoshi use the integrated GPU**: experimental opt-in for Ollama on Intel Arc and similar iGPUs; toggling restarts Ollama (a confirmation is shown first). The status line shows whether Ollama is actually using GPU or CPU.
 - Pikura never launches the Ollama installer without asking.
 
 ## AI acceleration (2.5)

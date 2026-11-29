@@ -37,7 +37,7 @@ From here you can:
 
 The collage you'd have hit with a plain **Add to Collage** click is pre-checked, so the common case is still one click. Collages that have reached the 100-item limit are greyed out and can't be checked.
 
-Adding **does not switch tabs** — you stay exactly where you are, and a status message confirms what was added and where.
+Adding **does not switch tabs**: you stay exactly where you are, and a status message confirms what was added and where.
 
 ## Naming a collage
 
@@ -75,18 +75,18 @@ Open the collage in a dedicated fullscreen window for a distraction-free view. T
 | Zoom | **Ctrl + mouse wheel** |
 | Pan | Click and drag |
 
-Navigation stays **scoped to the collage** — a collage of four images navigates those four, rather than wandering into the surrounding gallery. The **Show** dropdown above the thumbnail strip lets you deliberately widen that to another collage, another tab, an artist's gallery, or everything at once.
+Navigation stays **scoped to the collage**: a collage of four images navigates those four, rather than wandering into the surrounding gallery. The **Show** dropdown above the thumbnail strip lets you deliberately widen that to another collage, another tab, an artist's gallery, or everything at once.
 
 See [[Fullscreen-Viewer]] for the full set of navigation options.
 
 ## Tab persistence
 
-- Collage tabs **persist across app restarts** — your collages, their names, and their contents are saved and restored when you reopen Pikura
+- Collage tabs **persist across app restarts**: your collages, their names, and their contents are saved and restored when you reopen Pikura
 - Other viewer tabs also persist and reopen across restarts
 
 ## Notes
 
-- Each collage is a unique tab — you can have multiple collage tabs open at once
+- Each collage is a unique tab: you can have multiple collage tabs open at once
 - The same artwork can live in several collages at the same time
 - Artworks in a collage can come from different artists, sections, and searches
 - The collage layout adapts to the number of images and their aspect ratios, preserving each image's natural shape

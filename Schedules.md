@@ -1,6 +1,6 @@
 # Schedules
 
-Automate downloads so Pixora runs them for you — no manual intervention needed.
+Automate downloads so Pixora runs them for you. No manual intervention needed.
 
 ## Schedule types
 
@@ -31,8 +31,8 @@ Automate downloads so Pixora runs them for you — no manual intervention needed
 
 ### Followed Artists options
 
-- **Artist limit** — max number of followed artists to process (default: all)
-- **Page range** — e.g. `1-5` to only grab the 5 most recent pages per artist
+- **Artist limit**: max number of followed artists to process (default: all)
+- **Page range**: e.g. `1-5` to only grab the 5 most recent pages per artist
 
 ### Specific Artists options
 
@@ -41,9 +41,9 @@ Automate downloads so Pixora runs them for you — no manual intervention needed
 
 ### Daily Rankings options
 
-- **Ranking mode** — daily, weekly, monthly, etc.
-- **Content type** — all, illust, ugoira, manga
-- **Date** — optional fixed date; leave blank for "today"
+- **Ranking mode**: daily, weekly, monthly, etc.
+- **Content type**: all, illust, ugoira, manga
+- **Date**: optional fixed date; leave blank for "today"
 
 ### Bookmarks options
 
@@ -77,5 +77,5 @@ The schedule list shows:
 
 - A background timer checks every minute for due schedules
 - On startup, all **On Startup** schedules execute immediately
-- Failed schedules log the error and continue — they won't block other schedules
+- Failed schedules log the error and continue. They won't block other schedules
 - Each schedule records `LastRunAt`, `NextRunAt`, and `LastError` in the database

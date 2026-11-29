@@ -9,8 +9,8 @@ Browse Pixiv's recommended artworks tailored to your account based on your brows
 - R-18 toggle
 - Inline artwork viewer with prev/next navigation
 - Side preview panel
-- Tag chips — click to search in Gallery
-- **View in new tabs** — open selected artworks in their own inline viewer tabs
+- Tag chips: click to search in Gallery
+- **View in new tabs**: open selected artworks in their own inline viewer tabs
 
 ## Advanced filtering
 
@@ -26,7 +26,7 @@ Discover supports the same client-side filters available across the app:
 
 ## Pixiv-connected actions
 
-Like, bookmark, follow, and comment on discovered artworks directly — all actions sync to your Pixiv account. See [[Gallery]] for details.
+Like, bookmark, follow, and comment on discovered artworks directly. All actions sync to your Pixiv account. See [[Gallery]] for details.
 
 ## Notes
 

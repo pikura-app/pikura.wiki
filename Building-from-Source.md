@@ -7,7 +7,7 @@
 | [.NET SDK](https://dotnet.microsoft.com/download) | 10.0 or later |
 | [Git](https://git-scm.com) | Any recent version |
 | Windows (for DPAPI) | Windows 10/11 recommended |
-| WebView2 Runtime | Required for login — ships with Windows 11; [download for Windows 10](https://developer.microsoft.com/microsoft-edge/webview2/) |
+| WebView2 Runtime | Required for login. Ships with Windows 11; [download for Windows 10](https://developer.microsoft.com/microsoft-edge/webview2/) |
 
 ## Clone
 

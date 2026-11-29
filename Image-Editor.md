@@ -41,8 +41,8 @@ All color-matrix adjustments (brightness, contrast, saturation, hue, temperature
 
 Overlays a solid color on top of the image at a specified opacity.
 
-- **Color** — click the color swatch button to open the color picker flyout. Defaults to black if opacity is set before a color is chosen.
-- **Opacity** — 0 – 100%. Moving the slider applies the overlay immediately.
+- **Color**: click the color swatch button to open the color picker flyout. Defaults to black if opacity is set before a color is chosen.
+- **Opacity**: 0 – 100%. Moving the slider applies the overlay immediately.
 
 The color picker flyout renders correctly in both light and dark mode.
 

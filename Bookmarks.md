@@ -8,16 +8,16 @@ Four tabs manage different types of saved artworks.
 
 Artworks you've bookmarked publicly on Pixiv. Visible to other users on your profile.
 
-- Bookmark and unbookmark artworks directly from Pikura — actions sync to your real Pixiv account
+- Bookmark and unbookmark artworks directly from Pikura. Actions sync to your real Pixiv account
 - Switch between public and private when bookmarking
 
 ## Private Bookmarks
 
-Artworks bookmarked privately — only visible to you.
+Artworks bookmarked privately. Only visible to you.
 
 ## Local Favorites
 
-Artworks saved within Pikura only — no Pixiv account required, never synced to Pixiv.
+Artworks saved within Pikura only. No Pixiv account required, never synced to Pixiv.
 
 - Organize into **custom folders**
 - Filter by folder name
@@ -46,9 +46,9 @@ Pixiv Collections you've bookmarked. This tab shows the collections themselves (
 
 All bookmark actions operate on your real Pixiv account:
 
-- **Like** an artwork (heart icon) — sends a like to Pixiv and increments the public like count (not a persistent save; use Bookmark to keep the artwork)
-- **Bookmark** publicly or privately — mirrors to your Pixiv bookmarks
-- **Follow / Unfollow** an artist — syncs with your Pixiv follows
+- **Like** an artwork (heart icon): sends a like to Pixiv and increments the public like count (not a persistent save; use Bookmark to keep the artwork)
+- **Bookmark** publicly or privately: mirrors to your Pixiv bookmarks
+- **Follow / Unfollow** an artist: syncs with your Pixiv follows
 - Like, bookmark, and follow counts update immediately across Gallery, Discover, Rankings, Search, Pixivision, Bookmarks, and the inline viewer
 
 ![Pixiv-connected actions](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/follows-bookmarks-favorites.png)

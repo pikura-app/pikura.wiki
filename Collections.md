@@ -1,6 +1,6 @@
 # Collections
 
-Browse and download Pixiv's curated collections — a beta curation feature available at [pixiv.net/collection](https://www.pixiv.net/collection).
+Browse and download Pixiv's curated collections. A beta curation feature available at [pixiv.net/collection](https://www.pixiv.net/collection).
 
 ![Collections](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/collections.png)
 
@@ -29,17 +29,17 @@ Switch to the **All** tab to browse the complete list of public collections.
 
 When you open a collection, you can see:
 
-- **Collection title and caption** — the curator's description
-- **Artwork grid** — all artworks in the collection displayed as browsable cards
-- **Creator's other collections** — discover more from the same curator
-- **R-18 filter** — toggle to show or hide R-18 content within the collection
+- **Collection title and caption**: the curator's description
+- **Artwork grid**: all artworks in the collection displayed as browsable cards
+- **Creator's other collections**: discover more from the same curator
+- **R-18 filter**: toggle to show or hide R-18 content within the collection
 
 ## Downloading collections
 
 | Action | How |
 |---|---|
 | Download selected | Check individual artworks, then click **Download Selected** |
-| Download entire collection | Click **Download All** — all artworks are saved into a single folder |
+| Download entire collection | Click **Download All**: all artworks are saved into a single folder |
 
 Downloaded collections are organized into a folder named after the collection.
 
@@ -51,7 +51,7 @@ Downloaded collections are organized into a folder named after the collection.
 ## Comments
 
 - **Read comments** on any collection
-- **Post comments** — text comments and sticker comments are supported
+- **Post comments**: text comments and sticker comments are supported
 - **Reply** to existing comment threads
 - **Delete** your own comments after confirmation
 - Pixiv custom-emoji shortcodes are supported in comments
@@ -62,10 +62,10 @@ Downloaded collections are organized into a folder named after the collection.
 
 Right-click any collection tile for quick actions:
 
-- **Open on pixiv.net** — opens the collection in your browser
-- **Copy collection link** — copies the URL to your clipboard
+- **Open on pixiv.net**: opens the collection in your browser
+- **Copy collection link**: copies the URL to your clipboard
 
 ## Notes
 
-- Pixiv does not provide a dedicated API for collections — Pikura scrapes collection data from the page's embedded Next.js payload
+- Pixiv does not provide a dedicated API for collections. Pikura scrapes collection data from the page's embedded Next.js payload
 - Collections is a Pixiv beta feature; availability may change

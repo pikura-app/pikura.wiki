@@ -4,11 +4,11 @@ Visualise your download history and usage patterns.
 
 ## Available statistics
 
-- **Total artworks downloaded** — lifetime count
-- **Downloads over time** — chart showing activity by day/week/month
-- **Top downloaded artists** — ranked by number of works downloaded
-- **Success / failure ratio** — completed vs failed jobs
-- **File size statistics** — total data downloaded
+- **Total artworks downloaded**: lifetime count
+- **Downloads over time**: chart showing activity by day/week/month
+- **Top downloaded artists**: ranked by number of works downloaded
+- **Success / failure ratio**: completed vs failed jobs
+- **File size statistics**: total data downloaded
 
 ## Data source
 

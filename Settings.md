@@ -1,12 +1,62 @@
 # Settings
 
-Settings are stored at `%APPDATA%\Pikura\settings.json` and saved automatically on every change.
+Settings are stored at `%APPDATA%\Pikura\settings.json` and saved as soon as you change them. The tabs run across the top in this order: General, Appearance, Downloads, Files & Naming, Image & Animation, Content Filtering, Hoshi AI & Translation, Advanced, Accounts, Updates, About.
+
+---
+
+## General
+
+### Language
+
+| Setting | Description |
+|---|---|
+| App language | UI display language. English, 日本語, 中文, 한국어. Applies **immediately**, no restart needed |
+| API language (Pixiv locale) | Language for Pixiv API requests (en, ja, zh, ko, es, fr, de, it, pt, ru) |
+
+> The Japanese, Chinese and Korean strings are machine-assisted and awaiting native-speaker review; corrections are very welcome via [an issue](https://github.com/pikura-app/pikura/issues/new).
+
+### Startup
+
+| Setting | Description |
+|---|---|
+| Start with Windows | Add to registry autostart |
+| Startup window state | Normal / Maximized / Minimized / System Tray |
+| Tray behavior | Disabled / Minimize to tray / Close to tray |
+| Reopen viewer tabs from last session on startup | When off, the viewer starts empty; your tabs are still saved, so turning it back on restores them |
+| Touch mode | Off / Auto / On. Enlarges buttons and fields when a touchscreen or pen is used |
+
+### Download Notifications
+
+Windows toast notifications for download jobs. Each toast shows the artist's profile photo as a banner image.
+
+| Setting | Default | Description |
+|---|---|---|
+| Download started | Off | Notify when a job begins |
+| Download completed | Off | Notify when a job finishes successfully |
+| Download failed | On | Notify when a job fails or completes with errors |
+
+Applies to individual, batch, and scheduled downloads.
+
+### Viewed History
+
+| Setting | Description |
+|---|---|
+| Auto-clear retention | Automatically delete history older than a configurable window |
+| Retention period | How long to keep viewed history (e.g. 30 days, 90 days, 1 year, forever) |
+
+See [[Viewed History]] for full details.
+
+### Analytics
+
+Choose the period the [[Analytics]] page covers.
 
 ---
 
 ## Appearance
 
-### Theme
+The first card holds Color mode, Themes and Background overlay. Accessibility has its own card below.
+
+### Color mode
 
 | Setting | Options |
 |---|---|
@@ -18,15 +68,13 @@ Settings are stored at `%APPDATA%\Pikura\settings.json` and saved automatically 
 
 ![Light and Dark mode](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/light-dark-mode-toggle.gif)
 
-### Accessibility
+Accent color is in the same section.
 
-| Setting | Options |
-|---|---|
-| Font size scale | 0.5x - 2.0x |
-| High contrast mode | On / Off |
-| Large fonts | On / Off |
-| Increased spacing | On / Off |
-| Reduce motion | On / Off |
+### Themes
+
+Optional Season, Holiday and Anime themes recolor the whole app, with separate Light and Dark palettes. Season themes have Tint, Scenery and Effects switches and an intensity setting. When more than one theme is on, **Colors from** picks which theme's palette the app uses.
+
+The same options appear on the Appearance step of Quick Setup.
 
 ### Background Overlay
 
@@ -49,13 +97,54 @@ See [[Background Overlay]] for full details.
 - Show side preview panel
 - Enable pagination + items per page
 
+### Accessibility
+
+| Setting | Options |
+|---|---|
+| Font size scale | 0.5x - 2.0x |
+| High contrast mode | On / Off |
+| Large fonts | On / Off |
+| Increased spacing | On / Off |
+| Reduce motion | On / Off |
+
 ---
 
-## Storage & Naming
+## Downloads
 
-### Download root
+### Download folder
 
 The global folder where all downloads are saved. Individual jobs can override this.
+
+### Download behavior
+
+| Setting | Description |
+|---|---|
+| Safe Mode | Anti-suspension mode. Sequential downloads with jittered delays |
+| Download artist avatar and banner | Fetch `avatar.jpg` and `banner.jpg` to each artist's folder |
+
+### More download options
+
+| Setting | Description |
+|---|---|
+| Subfolder per submission | Create a subfolder for multi-page works |
+| Separate R-18 folder | R-18 content goes into its own folder |
+| Overwrite mode | Skip / Overwrite / Backup old file |
+| Min file size (KB) | Skip files smaller than this |
+| Max file size (KB) | Skip files larger than this |
+| Max concurrent downloads | Parallel download slots (default: 3) |
+| Retry count | Auto-retry attempts on failure |
+| Retry delay (sec) | Wait between retries |
+| Download delay (sec) | Wait between individual file downloads |
+| Buffer size (KB) | Download stream buffer |
+| Timeout (sec) | Per-file download timeout |
+| Tags separator | Character between tags in `%tags%` token |
+| Date format | Format string for `%date%` token |
+
+FANBOX download settings are also on this tab. See [[FANBOX]].
+
+---
+
+## Files & Naming
 
 ### Folder template
 
@@ -104,43 +193,6 @@ Controls the filename of each downloaded file.
 | `%searchTags%` | Searched tags |
 | `%tags%` | All artwork tags |
 
-### Download behavior
-
-| Setting | Description |
-|---|---|
-| Safe Mode | Anti-suspension mode — sequential downloads with jittered delays |
-| Download artist avatar and banner | Fetch `avatar.jpg` and `banner.jpg` to each artist's folder |
-
-### Other storage settings
-
-| Setting | Description |
-|---|---|
-| Subfolder per submission | Create a subfolder for multi-page works |
-| Separate R-18 folder | R-18 content goes into its own folder |
-| Overwrite mode | Skip / Overwrite / Backup old file |
-| Min file size (KB) | Skip files smaller than this |
-| Max file size (KB) | Skip files larger than this |
-| Max concurrent downloads | Parallel download slots (default: 3) |
-| Retry count | Auto-retry attempts on failure |
-| Retry delay (sec) | Wait between retries |
-| Download delay (sec) | Wait between individual file downloads |
-| Buffer size (KB) | Download stream buffer |
-| Timeout (sec) | Per-file download timeout |
-| Tags separator | Character between tags in `%tags%` token |
-| Date format | Format string for `%date%` token |
-
-### Ugoira (animated images)
-
-| Setting | Description |
-|---|---|
-| Convert to WebM | Uses FFmpeg |
-| Convert to GIF | |
-| Convert to WebP | |
-| Convert to APNG | |
-| Keep original ZIP | Keep the raw Ugoira ZIP after conversion |
-| FFmpeg codec | e.g. `libvpx-vp9` |
-| FFmpeg CRF | Quality setting (lower = better, larger file) |
-
 ### Per-file metadata
 
 One sidecar per downloaded artwork, saved beside its images.
@@ -159,14 +211,40 @@ One sidecar per downloaded artwork, saved beside its images.
 
 ### Metadata export (spreadsheet)
 
-Separate from the per-file sidecars above: **one table listing every artwork**, rather than one file per artwork. Found under **Image processing**.
+Separate from the per-file sidecars above: **one table listing every artwork**, rather than one file per artwork. It sits in the same **Metadata Export** card.
 
 | Setting | Description |
 |---|---|
 | Also export artwork metadata with downloads | Each finished job writes `<job name>-metadata.<ext>` into its output folder. Off by default |
 | File format | CSV, TSV, JSON, or plain text |
 
-Metadata can also be exported **without downloading anything** — right-click an artwork, or a past job in History. See [[Metadata-Export]] for the full field list.
+Metadata can also be exported **without downloading anything**: right-click an artwork, or a past job in History. See [[Metadata-Export]] for the full field list.
+
+### Library
+
+Library index settings. See [[Library]].
+
+### Per-account download settings
+
+Overrides for the account you're signed in with. Leave a field blank to use the global setting. See [[Authentication & Accounts]].
+
+---
+
+## Image & Animation
+
+Resize presets, output format and a custom output folder for processed images.
+
+### FFmpeg & Animated (Ugoira)
+
+| Setting | Description |
+|---|---|
+| Convert to WebM | Uses FFmpeg |
+| Convert to GIF | |
+| Convert to WebP | |
+| Convert to APNG | |
+| Keep original ZIP | Keep the raw Ugoira ZIP after conversion |
+| FFmpeg codec | e.g. `libvpx-vp9` |
+| FFmpeg CRF | Quality setting (lower = better, larger file) |
 
 ---
 
@@ -186,37 +264,14 @@ Block artworks from appearing anywhere in the app by tag, title, or member ID. B
 
 | Blocklist type | Description |
 |---|---|
-| Blocklist tags | Exact or regex match — hide artworks with matching tags |
-| Blocklist titles | Exact or regex match — hide artworks with matching titles |
+| Blocklist tags | Exact or regex match. Hide artworks with matching tags |
+| Blocklist titles | Exact or regex match. Hide artworks with matching titles |
 | Blocklist member IDs | Block specific artists by user ID |
 | Blocklist scope | Configure where each blocklist applies (Gallery, Rankings, Discover, Bookmarks, Search, Pixivision, Viewed History, Downloads) |
 
 ---
 
-## Viewed History
-
-| Setting | Description |
-|---|---|
-| Auto-clear retention | Automatically delete history older than a configurable window |
-| Retention period | How long to keep viewed history (e.g. 30 days, 90 days, 1 year, forever) |
-
-See [[Viewed History]] for full details.
-
----
-
-## Advanced
-
-| Setting | Description |
-|---|---|
-| Use proxy | Enable HTTP/HTTPS proxy |
-| Proxy address | e.g. `http://127.0.0.1:8080` |
-| SSL verification | Disable for custom proxies |
-| Respect robots.txt | Follow crawl restrictions |
-| Pixiv locale | Language for API requests (en, ja, zh, ko, es, fr, de, it, pt, ru) |
-
----
-
-## Hoshi AI
+## Hoshi AI & Translation
 
 See [[Hoshi-AI-Assistant]] for full details.
 
@@ -229,16 +284,60 @@ See [[Hoshi-AI-Assistant]] for full details.
 | Tag threshold | Minimum confidence for tagger predictions |
 | Max tags | Maximum tags returned by the tagger |
 | Auto-tag downloads | Run tagger on every downloaded image |
-| Recommended models | One-click install chips — now recommends fast non-thinking `-instruct` vision models; a warning appears when a slower "thinking" model is selected |
+| Recommended models | One-click install chips. Now recommends fast non-thinking `-instruct` vision models; a warning appears when a slower "thinking" model is selected |
 | Let Hoshi use the integrated GPU | Experimental: makes Ollama use an iGPU (e.g. Intel Arc) instead of CPU. Restarts Ollama with a confirmation. Status line shows GPU/CPU |
 | Hoshi chat retention & storage | Automatic cleanup of old unpinned/unarchived chats; storage panel shows database and image usage |
 | Installed models | Browse, use, and uninstall models |
 
-## AI acceleration
+### AI acceleration
 
 | Setting | Options | Description |
 |---|---|---|
 | AI acceleration | Auto / GPU (DirectML) / CPU only | Hardware for Pikura's own AI models (the anime tagger). Auto uses the GPU when available and falls back to the CPU. Status text shows the provider in use |
+
+Novel translation uses Google Translate or Hoshi. See [[Novels]].
+
+---
+
+## Advanced
+
+### Network / Proxy
+
+| Setting | Description |
+|---|---|
+| Use proxy | Enable HTTP/HTTPS proxy |
+| Proxy address | e.g. `http://127.0.0.1:8080` |
+| SSL verification | Disable for custom proxies |
+| Respect robots.txt | Follow crawl restrictions |
+
+### Reverse image search
+
+A SauceNAO API key for searching inside Pikura. See [[Library]].
+
+### Diagnostics & Logging
+
+| Setting | Description |
+|---|---|
+| Verbose logging | Extra log output to `pikura.log` |
+
+### Log file locations
+
+| File | Path |
+|---|---|
+| App log | `%APPDATA%\Pikura\pikura.log` |
+| Download log | `%APPDATA%\Pikura\download.log` |
+| Crash log | `%USERPROFILE%\Desktop\pikura-crash.txt` |
+| Settings | `%APPDATA%\Pikura\settings.json` |
+
+### Settings & data
+
+Reset all settings to their defaults, open `settings.json`, or remove all Pikura data. Each asks you to confirm first.
+
+---
+
+## Accounts
+
+Add, switch and remove pixiv accounts. See [[Authentication & Accounts]].
 
 ---
 
@@ -255,40 +354,7 @@ When an update is ready, a banner appears at the top of the main window. Click *
 
 ---
 
-## Config
-
-### Language
-
-| Setting | Description |
-|---|---|
-| App language | UI display language — English, 日本語, 中文, 한국어. Applies **immediately**, no restart needed |
-| API language (Pixiv locale) | Language for Pixiv API requests (en, ja, zh, ko, es, fr, de, it, pt, ru) |
-
-> The Japanese, Chinese and Korean strings are machine-assisted and awaiting native-speaker review; corrections are very welcome via [an issue](https://github.com/pikura-app/pikura/issues/new).
-
-### Startup
-
-| Setting | Description |
-|---|---|
-| Start with Windows | Add to registry autostart |
-| Startup window state | Normal / Maximized / Minimized / System Tray |
-| Tray behavior | Disabled / Minimize to tray / Close to tray |
-| Reopen viewer tabs from last session on startup | When off, the viewer starts empty; your tabs are still saved, so turning it back on restores them |
-| Touch mode | Off / Auto / On — enlarges buttons and fields when a touchscreen or pen is used |
-
-### Download Notifications
-
-Windows toast notifications for download jobs. Each toast shows the artist's profile photo as a banner image.
-
-| Setting | Default | Description |
-|---|---|---|
-| Download started | Off | Notify when a job begins |
-| Download completed | Off | Notify when a job finishes successfully |
-| Download failed | On | Notify when a job fails or completes with errors |
-
-Applies to individual, batch, and scheduled downloads.
-
-### About
+## About
 
 | Setting | Description |
 |---|---|
@@ -296,17 +362,4 @@ Applies to individual, batch, and scheduled downloads.
 | View Changelog | Opens the changelog for the current version |
 | Version | Current Pikura version |
 
-### Diagnostics & Logging
-
-| Setting | Description |
-|---|---|
-| Verbose logging | Extra log output to `pikura.log` |
-
-### Log file locations
-
-| File | Path |
-|---|---|
-| App log | `%APPDATA%\Pikura\pikura.log` |
-| Download log | `%APPDATA%\Pikura\download.log` |
-| Crash log | `%USERPROFILE%\Desktop\pikura-crash.txt` |
-| Settings | `%APPDATA%\Pikura\settings.json` |
+License and the libraries Pikura is built with. **Run setup again** opens Quick Setup.

@@ -1,6 +1,6 @@
 # Search
 
-Global search across Pixiv's entire library — not limited to your followed artists. Search for illustrations, manga, novels, and users from a single tab.
+Global search across Pixiv's entire library. Not limited to your followed artists. Search for illustrations, manga, novels, and users from a single tab.
 
 ![Search tab](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/search-tab.gif)
 
@@ -10,7 +10,7 @@ Global search across Pixiv's entire library — not limited to your followed art
 |---|---|
 | Illustrations | Search for illustrations and ugoira (animated works) |
 | Manga | Search for manga-type works |
-| Novels | Search for text-based novels |
+| Novels | Search novels. They open in the [[Novels]] reader |
 | Users | Search for Pixiv users by name |
 
 ## Entering a search
@@ -28,7 +28,7 @@ When the search bar is focused, **Popular Tags** are shown as clickable chips be
 
 ## Search History
 
-Your last **25 searches** are saved with the filters you used at the time. Click the search bar to see a **History dropdown** — click any previous search to re-run it with the same filters.
+Your last **25 searches** are saved with the filters you used at the time. Click the search bar to see a **History dropdown**: click any previous search to re-run it with the same filters.
 
 ![Search history](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/search-history.png)
 
@@ -53,6 +53,12 @@ Expand the filter panel to fine-tune results:
 - Use spaces to include multiple keywords: `cat girl`
 - Use `-` to exclude keywords: `cat -dog`
 - Combine freely: `landscape sunset -photo`
+
+## Search tabs
+
+Search has tabs, like a browser. Click **+** for a new search. Ctrl+click or middle-click a tag to open it in a new Search tab; artwork tag menus also have **Search in a new Search tab**.
+
+Each tab keeps its own query, category, filters, results and scroll position. Right-click a tab to close it, the other tabs, or the tabs to its right. Open tabs come back after a restart and search again when you open them. Up to 10 tabs can be open; a tab hidden for 2 minutes frees its thumbnails until you return.
 
 ## View in new tabs
 
@@ -80,5 +86,5 @@ Search results can be further filtered client-side with the same tools available
 ## Notes
 
 - Search uses Pixiv's live search API and requires a signed-in account
-- Sort by popularity is a Pixiv Premium feature — free accounts can only sort by date
+- Sort by popularity is a Pixiv Premium feature. Free accounts can only sort by date
 - Results are paginated; scroll or click Next to load more

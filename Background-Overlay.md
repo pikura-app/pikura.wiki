@@ -44,7 +44,7 @@ Blank lines and lines starting with `#` or `//` are ignored, so you can annotate
 ### What to expect
 
 - Adding a **single** entry opens the preview window so you can position and adjust it before committing
-- Adding **several** skips the preview — ten dialogs in a row would be worse than none. Adjust them afterwards with each image's **Edit** button
+- Adding **several** skips the preview: ten dialogs in a row would be worse than none. Adjust them afterwards with each image's **Edit** button
 - Adding stops at the ten-image limit rather than pushing out images already in rotation, and tells you how many were skipped
 - The input box is only cleared when everything succeeded, so a bad entry stays on screen to be fixed
 
@@ -93,5 +93,5 @@ Background overlay settings are found in **Settings → Appearance → Backgroun
 ## Notes
 
 - The overlay sits behind all UI elements so it never interferes with normal app usage
-- Performance impact is minimal — images are pre-decoded and cached
+- Performance impact is minimal: images are pre-decoded and cached
 - Background settings persist across app restarts

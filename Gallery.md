@@ -22,7 +22,7 @@ Browse the full artwork galleries of every artist you follow on Pixiv.
 | Show info strip | Toggle |
 | Side preview panel | Toggle |
 
-Thumbnails load lazily. Switching artists cancels the previous load immediately. Switching back to a previously loaded artist restores from in-memory cache — no network call.
+Thumbnails load lazily. Switching artists cancels the previous load immediately. Switching back to a previously loaded artist restores from in-memory cache. No network call.
 
 ## Gallery search
 
@@ -59,11 +59,11 @@ All sections share a common set of client-side filters that apply instantly:
 | Blocklist scope | Filter by tag, title, or member ID blocklists |
 
 When filters are active, the status bar shows:  
-`Artist — N shown (M loaded / T total)`
+`Artist · N shown (M loaded of T)`
 
 ## Artwork ID search
 
-Enter a Pixiv illust ID directly to jump to that specific artwork — bypasses the artist list.
+Enter a Pixiv illust ID directly to jump to that specific artwork. Bypasses the artist list.
 
 ## Recent feed
 
@@ -75,18 +75,18 @@ Click any artwork card to open it in the side panel without leaving the gallery.
 
 - Navigate **prev / next** through the loaded artist gallery
 - Navigate to **first / last** artwork with `<<` and `>>` buttons
-- **Jump to artwork** — enter a position number and press Enter
+- **Jump to artwork**: enter a position number and press Enter
 - Full-resolution image display with zoom
 - Page count badge for multi-page works
 - View title, artist, tags, dimensions, upload date, bookmark count
-- **Public artwork statistics** — like, bookmark, and view counts from Pixiv
+- **Public artwork statistics**: like, bookmark, and view counts from Pixiv
 - Download the full artwork with one click
 - Select specific pages to download
 - Open in **Hoshi AI** panel for analysis
 
 ### Chrome-style tab reordering
 
-Inline viewer tabs can be **dragged to reorder** — tabs lift and neighboring tabs slide aside smoothly as you drag, just like browser tabs.
+Inline viewer tabs can be **dragged to reorder**: tabs lift and neighboring tabs slide aside smoothly as you drag, just like browser tabs.
 
 ### View in new tabs
 
@@ -94,7 +94,7 @@ Select artworks and open them in their own inline viewer tabs from Gallery, Disc
 
 ### Tab persistence
 
-All viewer tabs (including collage tabs) **persist across app restarts** — your open tabs are saved and restored when you reopen Pikura.
+All viewer tabs (including collage tabs) **persist across app restarts**: your open tabs are saved and restored when you reopen Pikura.
 
 ### Fullscreen
 
@@ -113,7 +113,7 @@ All viewer tabs (including collage tabs) **persist across app restarts** — you
 | Copy artwork ID · Copy artist ID · 📋 Copy image | |
 | 🖼 Use as app background | Adds it to the [[Background-Overlay]] rotation |
 | 💾 Export metadata… | Saves this artwork's details to CSV/TSV/JSON/TXT |
-| 💾 Export metadata of selected… | Same for every selected artwork — see [[Metadata-Export]] |
+| 💾 Export metadata of selected… | Same for every selected artwork. See [[Metadata-Export]] |
 
 ## Pixiv-connected actions
 
@@ -121,8 +121,8 @@ All actions operate on your real Pixiv account:
 
 | Action | Description |
 |---|---|
-| Like | Heart icon — increments the public like count on Pixiv |
-| Bookmark | Public or private — mirrors to your Pixiv bookmarks |
+| Like | Heart icon. Increments the public like count on Pixiv |
+| Bookmark | Public or private. Mirrors to your Pixiv bookmarks |
 | Follow / Unfollow | Syncs with your Pixiv follows |
 | Comment | Post text and sticker comments with Pixiv emoji support |
 | View count | Recorded on Pixiv when you view an artwork |
