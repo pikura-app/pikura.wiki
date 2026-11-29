@@ -2,7 +2,7 @@
 
 > A modern desktop manager for Pixiv artwork. Browse, download, schedule, and organise your collection.
 
-![Pikura Gallery](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/dark-mode.png)
+![Pikura Gallery](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/gallery.png)
 
 ## Pages
 

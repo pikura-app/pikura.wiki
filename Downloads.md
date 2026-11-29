@@ -2,6 +2,8 @@
 
 Pikura's download system supports multiple input types, per-job settings overrides, and a persistent job queue.
 
+![Batch Download](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/batch.png)
+
 ## Batch Download: By Artist
 
 1. Enter a Pixiv user ID or profile URL
@@ -71,6 +73,8 @@ The Download Preset dialog shows a page-selection text box for each selected art
 Apply buttons in the page picker let you apply the current preset only to selected pages, or to the whole artwork.
 
 ## Job Queue & History
+
+![Jobs](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/jobs.png)
 
 All jobs are persisted in `%APPDATA%\Pikura\downloads.db` (SQLite).
 

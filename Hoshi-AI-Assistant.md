@@ -2,6 +2,8 @@
 
 Hoshi (ほし) is Pikura's built-in local AI assistant, powered by [Ollama](https://ollama.com). Everything runs on your machine. No data leaves your computer.
 
+![Hoshi](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/hoshi.png)
+
 ## Requirements
 
 - [Ollama](https://ollama.com/download) installed and running

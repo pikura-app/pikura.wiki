@@ -2,7 +2,7 @@
 
 Browse and download Pixiv's curated collections. A beta curation feature available at [pixiv.net/collection](https://www.pixiv.net/collection).
 
-![Collections](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/collections.png)
+![Collections](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/collections.png)
 
 ## What are Pixiv Collections?
 

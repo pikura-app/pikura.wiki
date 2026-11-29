@@ -2,6 +2,8 @@
 
 Dic shows [pixiv Encyclopedia](https://dic.pixiv.net) articles inside Pikura, so you can look up a tag, character or series without leaving the app.
 
+![Dic](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/dic.png)
+
 ## Browsing
 
 - **Home** lists Popular, Updated and New articles, and a Weekly and Monthly ranking.

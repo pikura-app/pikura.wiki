@@ -2,6 +2,8 @@
 
 Browse Pixiv's ranking charts. Daily, weekly, monthly, and more.
 
+![Rankings](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/rankings.png)
+
 ## Ranking modes
 
 | Mode | Description |

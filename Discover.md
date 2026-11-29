@@ -2,6 +2,8 @@
 
 Browse Pixiv's recommended artworks tailored to your account based on your browsing and bookmark history.
 
+![Discover](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/discover.png)
+
 ## Features
 
 - Paginated browsing

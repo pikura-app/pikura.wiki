@@ -2,7 +2,7 @@
 
 Four tabs manage different types of saved artworks.
 
-![Bookmarks](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/bookmarks.png)
+![Bookmarks](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/bookmarks.png)
 
 ## Public Bookmarks
 

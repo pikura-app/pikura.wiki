@@ -6,6 +6,8 @@ Settings are stored at `%APPDATA%\Pikura\settings.json` and saved as soon as you
 
 ## General
 
+![Settings › General](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/settings-general.png)
+
 ### Language
 
 | Setting | Description |
@@ -53,6 +55,8 @@ Choose the period the [[Analytics]] page covers.
 ---
 
 ## Appearance
+
+![Settings › Appearance](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/settings-appearance.png)
 
 The first card holds Color mode, Themes and Background overlay. Accessibility has its own card below.
 
@@ -111,6 +115,8 @@ See [[Background Overlay]] for full details.
 
 ## Downloads
 
+![Settings › Downloads](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/settings-downloads.png)
+
 ### Download folder
 
 The global folder where all downloads are saved. Individual jobs can override this.
@@ -145,6 +151,8 @@ FANBOX download settings are also on this tab. See [[FANBOX]].
 ---
 
 ## Files & Naming
+
+![Settings › Files & Naming](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/settings-files.png)
 
 ### Folder template
 
@@ -232,6 +240,8 @@ Overrides for the account you're signed in with. Leave a field blank to use the 
 
 ## Image & Animation
 
+![Settings › Image & Animation](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/settings-image.png)
+
 Resize presets, output format and a custom output folder for processed images.
 
 ### FFmpeg & Animated (Ugoira)
@@ -249,6 +259,8 @@ Resize presets, output format and a custom output folder for processed images.
 ---
 
 ## Content Filtering
+
+![Settings › Content Filtering](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/settings-filtering.png)
 
 | Setting | Options |
 |---|---|
@@ -272,6 +284,8 @@ Block artworks from appearing anywhere in the app by tag, title, or member ID. B
 ---
 
 ## Hoshi AI & Translation
+
+![Settings › Hoshi AI & Translation](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/settings-hoshi.png)
 
 See [[Hoshi-AI-Assistant]] for full details.
 
@@ -300,6 +314,8 @@ Novel translation uses Google Translate or Hoshi. See [[Novels]].
 ---
 
 ## Advanced
+
+![Settings › Advanced](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/settings-advanced.png)
 
 ### Network / Proxy
 
@@ -337,11 +353,15 @@ Reset all settings to their defaults, open `settings.json`, or remove all Pikura
 
 ## Accounts
 
+![Settings › Accounts](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/settings-accounts.png)
+
 Add, switch and remove pixiv accounts. See [[Authentication & Accounts]].
 
 ---
 
 ## Updates
+
+![Settings › Updates](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/settings-updates.png)
 
 | Setting | Options | Description |
 |---|---|---|
@@ -355,6 +375,8 @@ When an update is ready, a banner appears at the top of the main window. Click *
 ---
 
 ## About
+
+![Settings › About](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/settings-about.png)
 
 | Setting | Description |
 |---|---|

@@ -2,7 +2,7 @@
 
 Browse the full artwork galleries of every artist you follow on Pixiv.
 
-![Gallery](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/dark-mode.png)
+![Gallery](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/gallery.png)
 
 ## Artist list
 

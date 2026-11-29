@@ -1,5 +1,7 @@
 The **Library** is a local index of everything Pikura has downloaded. Plus any other artwork folders you add under **Library folders → + Add folder…** (subfolders are included). It stays on your machine; nothing is uploaded.
 
+![Library](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/library.png)
+
 ## What's indexed
 
 Every file you download through Pikura is added automatically. A one-time scan of your existing download folders picks up artwork downloaded before the Library existed (or downloaded elsewhere). For each file the Library keeps the title, artist, pixiv tags, AI tags, rating and dimensions, and a thumbnail.

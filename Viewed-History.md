@@ -2,7 +2,7 @@
 
 Every artwork you open in Pikura's inline viewer is automatically recorded in your local browsing history. Unlike Pixiv's own history (which is capped for non-Premium users), Pikura's Viewed History is unlimited and stored entirely on your machine.
 
-![Viewed History](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/viewed.png)
+![Viewed History](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/history.png)
 
 ## View modes
 

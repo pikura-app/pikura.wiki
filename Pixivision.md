@@ -2,7 +2,7 @@
 
 Browse [pixivision.net](https://www.pixivision.net)'s editorial article feed directly within Pikura. Artist interviews, featured spotlights, illustration tutorials, and themed showcases.
 
-![Pixivision](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/pixivision.png)
+![Pixivision](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/pixivision.png)
 
 ## Browsing articles
 

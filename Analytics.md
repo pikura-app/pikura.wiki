@@ -2,6 +2,8 @@
 
 Visualise your download history and usage patterns.
 
+![Analytics](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/analytics.png)
+
 ## Available statistics
 
 - **Total artworks downloaded**: lifetime count

@@ -2,6 +2,8 @@
 
 Global search across Pixiv's entire library. Not limited to your followed artists. Search for illustrations, manga, novels, and users from a single tab.
 
+![Search](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/search.png)
+
 ![Search tab](https://raw.githubusercontent.com/pikura-app/pikura/main/src/Pikura.Avalonia/Assets/FeatureHighlights/search-tab.gif)
 
 ## Search categories

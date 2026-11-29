@@ -1,6 +1,6 @@
 # Schedules
 
-Automate downloads so Pixora runs them for you. No manual intervention needed.
+Automate downloads so Pikura runs them for you. No manual intervention needed.
 
 ## Schedule types
 
@@ -17,7 +17,7 @@ Automate downloads so Pixora runs them for you. No manual intervention needed.
 |---|---|
 | **Daily at time** | Runs at a specific HH:MM every day (e.g. 3:00 AM) |
 | **Every N hours** | Interval-based (e.g. every 6 hours) |
-| **On startup** | Runs once each time Pixora launches |
+| **On startup** | Runs once each time Pikura launches |
 | **Once** | Runs at a specific date/time, then disables itself |
 
 ## Creating a schedule
