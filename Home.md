@@ -35,7 +35,7 @@
 | [[Security]] | Credential encryption, no telemetry, auto-update |
 | [[Building-from-Source]] | How to build and run locally |
 
-**New in 2.7:** Search tabs, a built-in novel reader with translation and downloads, Dic, and Season, Holiday and Anime themes. See the [release notes](https://github.com/pikura-app/pikura/releases/latest).
+**New in 2.9:** Titlebar Workspace Tabs, side-by-side Split View with independent responsive panels, Collection-named Collage tabs & downloads, working Badges/Tags across all Collection layouts, and expanded Analytics (Dic articles & terms, Collages, Collections, Hoshi AI, translations, and searches). See the [release notes](https://github.com/pikura-app/pikura/releases/latest).
 
 ## Quick links
 

@@ -69,3 +69,10 @@ Right-click any collection tile for quick actions:
 
 - Pixiv does not provide a dedicated API for collections. Pikura scrapes collection data from the page's embedded Next.js payload
 - Collections is a Pixiv beta feature; availability may change
+
+
+## Improvements in v2.9
+
+- **Collection-named Collage tabs & downloads:** Opening a Collage from a Collection names the Collage tab after the Collection, and downloading the Collage saves to a matching sanitized folder/job name (with numeric suffixes for duplicates).
+- **Badges & Tags across all layouts:** Badges and Tags toggles work consistently in Fixed, Natural, and List layouts.
+- **Cleaner toolbar:** Deduplicated controls and a condensed header make Collections easier to scan.

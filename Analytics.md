@@ -1,23 +1,25 @@
 # Analytics
 
-Visualise your download history and usage patterns.
+Pikura's **Analytics** dashboard tracks your local browsing, reading, download, and feature activity — entirely on your device.
 
-![Analytics](https://raw.githubusercontent.com/wiki/pikura-app/pikura/images/analytics.png)
+## What Is Tracked
 
-## Available statistics
+- **Artworks & Media:** Artwork views, R-18 views, Manga, Ugoira, and download volume / job history.
+- **Reading & Reference:** Pixivision articles, Novels, and **Dic articles & terms** (tracked separately from Pixivision, preserving repeat-visit timestamps).
+- **Collections & Collages:** Collection browsing and Collage creation/opening.
+- **Tools & Search:** Hoshi AI sessions, Novel translations, and Search queries.
 
-- **Total artworks downloaded**: lifetime count
-- **Downloads over time**: chart showing activity by day/week/month
-- **Top downloaded artists**: ranked by number of works downloaded
-- **Success / failure ratio**: completed vs failed jobs
-- **File size statistics**: total data downloaded
+## Dashboard Cards
 
-## Data source
+Every card supports period filtering (`7d`, `30d`, `All`, etc.):
 
-Analytics are computed from the local SQLite download database at `%APPDATA%\Pikura\downloads.db`. No data is sent anywhere.
+- **Total Activity Bar:** Visual breakdown across views, downloads, articles, Dic, novels, collages, collections, Hoshi AI, translations, and searches.
+- **Feature Activity:** Breakdown of feature usage across Pikura.
+- **Top Dic Articles & Terms:** Most-visited encyclopedia articles and tags.
+- **Top Collages & Collections:** Most-opened collages and collections.
+- **Top Searches:** Most frequent search queries.
 
-## Notes
+## Privacy & Storage
 
-- Analytics update in real time as downloads complete
-- Historical data is preserved across app restarts
-- The database can be backed up or moved between machines
+- Activity data is stored locally under `%APPDATA%\Pikura\` (`downloads.db` and `feature-activity.json`).
+- **Incognito Mode** pauses feature activity logging automatically.

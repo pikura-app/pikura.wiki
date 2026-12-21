@@ -90,3 +90,9 @@ See [[Fullscreen-Viewer]] for the full set of navigation options.
 - The same artwork can live in several collages at the same time
 - Artworks in a collage can come from different artists, sections, and searches
 - The collage layout adapts to the number of images and their aspect ratios, preserving each image's natural shape
+
+
+## Improvements in v2.9
+
+- **Collection-named tabs & downloads:** Collages opened from a Collection carry the Collection title on the tab and use it as the output folder/job name when downloading.
+- **Cleaner grid chrome:** Removed duplicate action bars/download buttons and hid the irrelevant zoom percentage in Collage grid mode; Collage tabs display a grid icon and item count badge.
